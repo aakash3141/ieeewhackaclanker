@@ -66,15 +66,13 @@ This overwrites the firmware currently on the Pico. No debug probe is needed.
 
 ## Expected display
 
-On power-up, a steady IEEE message appears on black. Letters are red, white,
-blue, green from left to right, centered in the 32x16 framebuffer and 14 pixels
-tall. There is no startup scan comparison or animation. The Pico LED blinks.
+On power-up, every pixel in the 32x16 framebuffer is set to CYAN (green and blue channels on). The panel continuously displays solid cyan for a power load test. The Pico LED blinks.
 
 This restores the original eight-address, 32-clock framebuffer mode. D remains
 configured on GP13 and is held low in this mode. The diagnostic APIs remain in
 display.c for later use. No scan profile was confirmed by the previous tests;
 the panel's physical mapping and intermittent wiring/logic issue remain unresolved.
-Changing the displayed message does not fix those electrical issues.
+Changing the displayed pattern does not fix those electrical issues.
 
 Only connect GP13 to an actual D input, never a GND position on the connector.
 
@@ -82,7 +80,7 @@ Only connect GP13 to an actual D input, never a GND position on the connector.
 
 - `display.h`: GPIO assignments and dimensions.
 - `display.c`: framebuffer, eight-color RGB driver, digit rendering.
-- `main.c`: steady IEEE lettering. The normal framebuffer driver remains available. Call
+- `main.c`: solid-cyan power test. The normal framebuffer driver remains available. Call
   `display_score(your_score)` to draw a score, and keep calling
   `display_refresh()` continuously to scan it. There is no background refresh;
   long sleeps, blocking input, or breakpoints will blank the panel.
