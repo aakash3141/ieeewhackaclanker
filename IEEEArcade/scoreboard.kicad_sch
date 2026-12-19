@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "80667439-1028-4ad9-9c29-b647394b7198")
-	(paper "A4")
+	(paper "A5")
 	(title_block
 		(title "Scoreboard")
 		(date "2026-11-05")
@@ -1070,6 +1070,146 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Conn_01x01_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x01_Pin"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x01, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x01_Pin_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -2073,126 +2213,161 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
-		(at 201.93 128.27)
+		(at 143.51 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "10d06ecc-2ec0-4d84-abae-ab8ff733069f")
 	)
 	(junction
-		(at 138.43 53.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "298aa30a-1300-4ace-adee-6eeaefb530a8")
-	)
-	(junction
-		(at 67.31 40.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2fa15757-21b6-4c77-ad46-c6f896fff7ee")
-	)
-	(junction
-		(at 74.93 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4d75eae4-3baf-4e13-b075-56de6c75ea03")
-	)
-	(junction
-		(at 50.8 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "567030cd-4a5d-426f-8b56-269f7307506b")
-	)
-	(junction
-		(at 80.01 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "68f5f568-09e9-4c50-b83e-ee019bbdd039")
-	)
-	(junction
-		(at 152.4 26.67)
+		(at 54.61 21.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "789ae0f1-5b9b-4c9e-8233-57de35bbe2c7")
 	)
 	(junction
-		(at 114.3 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "78e721c2-955d-4b4d-924d-ba0a0d203226")
-	)
-	(junction
-		(at 90.17 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7b8fe553-3107-42e4-a4a5-160c72f48b21")
-	)
-	(junction
-		(at 62.23 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "98712e6e-0011-43c3-a56f-1a0619871b0a")
-	)
-	(junction
-		(at 193.04 119.38)
+		(at 134.62 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "98b41b49-6a6c-4580-bd91-5851c511fedd")
 	)
 	(junction
-		(at 104.14 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a30eb210-f61b-49ab-b161-fcee062a9fb2")
-	)
-	(junction
-		(at 43.18 35.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d972a51c-5520-419b-b9a7-e75c5f51e5bf")
-	)
-	(junction
-		(at 92.71 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e52fb373-2cfa-4d27-ad73-5616ce0b781a")
-	)
-	(junction
-		(at 110.49 83.82)
+		(at 53.34 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f0dc2106-1e9f-4046-a8aa-20e1fd582947")
 	)
 	(no_connect
-		(at 123.19 109.22)
+		(at 66.04 104.14)
 		(uuid "834dbcd7-c039-479e-a026-4a2e51daa7b0")
 	)
 	(no_connect
-		(at 123.19 96.52)
-		(uuid "c15684be-2c3e-4c29-aa08-71c3f3dbdebb")
-	)
-	(no_connect
-		(at 123.19 111.76)
+		(at 66.04 106.68)
 		(uuid "c2904cbb-64c1-4806-ac9b-f4db74f00197")
 	)
 	(no_connect
-		(at 123.19 106.68)
+		(at 66.04 101.6)
 		(uuid "f23c9e9f-8f6c-4ac8-b06a-277d47272ac3")
 	)
 	(wire
 		(pts
-			(xy 92.71 45.72) (xy 92.71 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "031ca04d-64df-45d2-b3b4-477c56e3c15e")
-	)
-	(wire
-		(pts
-			(xy 134.62 93.98) (xy 151.13 93.98)
+			(xy 77.47 88.9) (xy 93.98 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2202,7 +2377,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 38.1) (xy 190.5 38.1)
+			(xy 88.9 33.02) (xy 92.71 33.02)
 		)
 		(stroke
 			(width 0)
@@ -2212,7 +2387,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 55.88) (xy 138.43 53.34)
+			(xy 40.64 50.8) (xy 40.64 48.26)
 		)
 		(stroke
 			(width 0)
@@ -2222,7 +2397,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 82.55) (xy 212.09 82.55)
+			(xy 147.32 45.72) (xy 152.4 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2232,7 +2407,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 82.55) (xy 189.23 82.55)
+			(xy 134.62 45.72) (xy 129.54 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2242,7 +2417,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 124.46) (xy 201.93 128.27)
+			(xy 143.51 86.36) (xy 143.51 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2252,17 +2427,17 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 50.8) (xy 114.3 50.8)
+			(xy 147.32 43.18) (xy 152.4 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0e324aae-7a44-440a-a2e7-767ba6bb401b")
+		(uuid "130dee5a-e735-4733-8e57-f8ac4cf95e80")
 	)
 	(wire
 		(pts
-			(xy 148.59 107.95) (xy 148.59 113.03)
+			(xy 86.36 59.69) (xy 86.36 64.77)
 		)
 		(stroke
 			(width 0)
@@ -2272,7 +2447,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 119.38) (xy 189.23 119.38)
+			(xy 134.62 81.28) (xy 130.81 81.28)
 		)
 		(stroke
 			(width 0)
@@ -2282,37 +2457,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 50.8) (xy 105.41 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16057d93-5a39-4a2d-8fd3-86699115d4e4")
-	)
-	(wire
-		(pts
-			(xy 45.72 38.1) (xy 139.7 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16da1220-b383-4662-b3ec-f8e32de425a8")
-	)
-	(wire
-		(pts
-			(xy 33.02 35.56) (xy 33.02 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1cf145a6-7e8d-4cef-9ae9-51846a81f7ad")
-	)
-	(wire
-		(pts
-			(xy 186.69 48.26) (xy 190.5 48.26)
+			(xy 88.9 43.18) (xy 92.71 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2322,7 +2467,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 119.38) (xy 97.79 119.38)
+			(xy 39.37 114.3) (xy 40.64 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2332,7 +2477,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 38.1) (xy 179.07 38.1)
+			(xy 67.31 33.02) (xy 81.28 33.02)
 		)
 		(stroke
 			(width 0)
@@ -2342,17 +2487,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 63.5) (xy 57.15 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "231a6009-db96-4bac-a478-5f630e03574e")
-	)
-	(wire
-		(pts
-			(xy 176.53 45.72) (xy 190.5 45.72)
+			(xy 78.74 40.64) (xy 92.71 40.64)
 		)
 		(stroke
 			(width 0)
@@ -2362,47 +2497,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 53.34) (xy 115.57 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2565865b-ea94-4c03-aba4-30ef994a06ef")
-	)
-	(wire
-		(pts
-			(xy 43.18 35.56) (xy 43.18 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "282a17cc-b7f0-400e-9a2c-eec9eeefbed7")
-	)
-	(wire
-		(pts
-			(xy 114.3 50.8) (xy 114.3 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29d664dc-9d73-47ce-afd3-26fa8ef73518")
-	)
-	(wire
-		(pts
-			(xy 82.55 45.72) (xy 82.55 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29f47ea1-5cd3-44ad-a04e-f7ef3a3b33b4")
-	)
-	(wire
-		(pts
-			(xy 165.1 43.18) (xy 179.07 43.18)
+			(xy 67.31 38.1) (xy 81.28 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2412,7 +2507,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 67.31) (xy 189.23 67.31)
+			(xy 134.62 30.48) (xy 129.54 30.48)
 		)
 		(stroke
 			(width 0)
@@ -2422,17 +2517,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 43.18) (xy 80.01 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c019833-816e-48b7-97b3-f2c3a1fc942a")
-	)
-	(wire
-		(pts
-			(xy 97.79 109.22) (xy 95.25 109.22)
+			(xy 40.64 104.14) (xy 31.75 104.14)
 		)
 		(stroke
 			(width 0)
@@ -2442,27 +2527,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 63.5) (xy 93.98 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31fd52bf-c590-4919-8338-b22d2dbd0d67")
-	)
-	(wire
-		(pts
-			(xy 207.01 85.09) (xy 212.09 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "346f34be-9ec3-4bb7-acba-46888d948ca9")
-	)
-	(wire
-		(pts
-			(xy 80.01 43.18) (xy 139.7 43.18)
+			(xy 39.37 38.1) (xy 41.91 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2472,37 +2537,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 48.26) (xy 93.98 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e86b899-5f3f-450c-b3bb-f8a62cc58dc3")
-	)
-	(wire
-		(pts
-			(xy 50.8 116.84) (xy 50.8 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "407b4645-d9e2-46a6-afbc-b78da0a63556")
-	)
-	(wire
-		(pts
-			(xy 57.15 40.64) (xy 57.15 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "407b5204-fa10-4441-8958-626b1c7a3062")
-	)
-	(wire
-		(pts
-			(xy 115.57 53.34) (xy 139.7 53.34)
+			(xy 40.64 48.26) (xy 41.91 48.26)
 		)
 		(stroke
 			(width 0)
@@ -2512,17 +2547,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 101.6) (xy 62.23 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44205036-b297-4dc7-8dd8-e56b939580b5")
-	)
-	(wire
-		(pts
-			(xy 207.01 74.93) (xy 212.09 74.93)
+			(xy 147.32 38.1) (xy 152.4 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2532,7 +2557,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 77.47) (xy 189.23 77.47)
+			(xy 134.62 40.64) (xy 129.54 40.64)
 		)
 		(stroke
 			(width 0)
@@ -2542,27 +2567,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 63.5) (xy 115.57 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48194cf9-b418-493f-9277-fa60e3f1489b")
-	)
-	(wire
-		(pts
-			(xy 33.02 63.5) (xy 33.02 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48851ed3-3ef1-4e11-8e61-0406f6a9b6ff")
-	)
-	(wire
-		(pts
-			(xy 157.48 26.67) (xy 152.4 26.67)
+			(xy 59.69 21.59) (xy 54.61 21.59)
 		)
 		(stroke
 			(width 0)
@@ -2572,7 +2577,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 128.27) (xy 201.93 129.54)
+			(xy 143.51 90.17) (xy 143.51 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2582,7 +2587,17 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 50.8) (xy 190.5 50.8)
+			(xy 129.54 35.56) (xy 134.62 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e0fcf1c-c499-4edd-9583-f6195ac4d412")
+	)
+	(wire
+		(pts
+			(xy 78.74 45.72) (xy 92.71 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2592,37 +2607,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 101.6) (xy 74.93 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "59bbd828-5c9b-42b9-a261-5b100222e93c")
-	)
-	(wire
-		(pts
-			(xy 40.64 116.84) (xy 40.64 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5bed1325-2cf8-45e3-83b5-24674ce3ed84")
-	)
-	(wire
-		(pts
-			(xy 207.01 80.01) (xy 212.09 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d2a72a6-2c98-494d-8baa-f3ac308ea6a0")
-	)
-	(wire
-		(pts
-			(xy 152.4 27.94) (xy 152.4 26.67)
+			(xy 54.61 22.86) (xy 54.61 21.59)
 		)
 		(stroke
 			(width 0)
@@ -2632,37 +2617,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 101.6) (xy 63.5 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64ecea4b-16bd-4045-ac12-74d6bb7361a7")
-	)
-	(wire
-		(pts
-			(xy 82.55 63.5) (xy 82.55 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "681dbe51-9456-4518-a4fe-c63dd6a433d3")
-	)
-	(wire
-		(pts
-			(xy 63.5 101.6) (xy 74.93 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69e2bd1f-60e5-43eb-8ad5-8e353f44a813")
-	)
-	(wire
-		(pts
-			(xy 123.19 93.98) (xy 127 93.98)
+			(xy 66.04 88.9) (xy 69.85 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2672,7 +2627,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 45.72) (xy 168.91 45.72)
+			(xy 67.31 40.64) (xy 71.12 40.64)
 		)
 		(stroke
 			(width 0)
@@ -2682,7 +2637,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 101.6) (xy 151.13 101.6)
+			(xy 87.63 96.52) (xy 93.98 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2692,7 +2647,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 101.6) (xy 137.16 101.6)
+			(xy 66.04 96.52) (xy 80.01 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2702,7 +2657,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 120.65) (xy 148.59 125.73)
+			(xy 86.36 72.39) (xy 86.36 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2712,7 +2667,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 72.39) (xy 212.09 72.39)
+			(xy 147.32 35.56) (xy 152.4 35.56)
 		)
 		(stroke
 			(width 0)
@@ -2722,47 +2677,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 35.56) (xy 43.18 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75ee8a0e-b83e-440a-bf11-b36fcdd3da57")
-	)
-	(wire
-		(pts
-			(xy 50.8 96.52) (xy 50.8 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "781dd590-ec06-499c-bb3c-294d54ffce06")
-	)
-	(wire
-		(pts
-			(xy 63.5 116.84) (xy 63.5 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "798c14f6-efec-4317-84c5-0896e2fde8b9")
-	)
-	(wire
-		(pts
-			(xy 50.8 99.06) (xy 50.8 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a6fa893-c727-47a1-9164-b9e9a61809e9")
-	)
-	(wire
-		(pts
-			(xy 50.8 99.06) (xy 97.79 99.06)
+			(xy 38.1 93.98) (xy 40.64 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2772,7 +2687,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 69.85) (xy 189.23 69.85)
+			(xy 129.54 33.02) (xy 134.62 33.02)
 		)
 		(stroke
 			(width 0)
@@ -2782,17 +2697,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 63.5) (xy 105.41 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7dd99f9e-c98f-43fa-a965-05676f9d2267")
-	)
-	(wire
-		(pts
-			(xy 165.1 50.8) (xy 168.91 50.8)
+			(xy 67.31 45.72) (xy 71.12 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2802,7 +2707,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 40.64) (xy 139.7 40.64)
+			(xy 39.37 35.56) (xy 41.91 35.56)
 		)
 		(stroke
 			(width 0)
@@ -2812,7 +2717,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 53.34) (xy 179.07 53.34)
+			(xy 67.31 48.26) (xy 81.28 48.26)
 		)
 		(stroke
 			(width 0)
@@ -2822,7 +2727,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 77.47) (xy 212.09 77.47)
+			(xy 147.32 40.64) (xy 152.4 40.64)
 		)
 		(stroke
 			(width 0)
@@ -2832,7 +2737,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 101.6) (xy 97.79 101.6)
+			(xy 38.1 96.52) (xy 40.64 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2842,7 +2747,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 127) (xy 193.04 128.27)
+			(xy 134.62 88.9) (xy 134.62 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2852,37 +2757,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 45.72) (xy 92.71 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a441646-411f-4627-9568-0ebe3ed74a9b")
-	)
-	(wire
-		(pts
-			(xy 67.31 43.18) (xy 67.31 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e4c3a72-d09a-47b8-8f3e-19eea11acf5f")
-	)
-	(wire
-		(pts
-			(xy 57.15 40.64) (xy 67.31 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8fbb53de-ff11-462c-9657-62114f5cf12b")
-	)
-	(wire
-		(pts
-			(xy 193.04 119.38) (xy 194.31 119.38)
+			(xy 134.62 81.28) (xy 135.89 81.28)
 		)
 		(stroke
 			(width 0)
@@ -2892,17 +2767,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 116.84) (xy 77.47 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "968a2d83-108a-41c8-8610-3664e1c2d05f")
-	)
-	(wire
-		(pts
-			(xy 95.25 116.84) (xy 97.79 116.84)
+			(xy 38.1 111.76) (xy 40.64 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2912,7 +2777,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 60.96) (xy 138.43 60.96)
+			(xy 41.91 55.88) (xy 40.64 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2922,7 +2787,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 35.56) (xy 139.7 35.56)
+			(xy 39.37 30.48) (xy 41.91 30.48)
 		)
 		(stroke
 			(width 0)
@@ -2932,17 +2797,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 63.5) (xy 45.72 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c86e192-5139-4efc-b2b7-cb5fd23e165a")
-	)
-	(wire
-		(pts
-			(xy 96.52 96.52) (xy 97.79 96.52)
+			(xy 36.83 91.44) (xy 40.64 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2952,17 +2807,17 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 43.18) (xy 69.85 55.88)
+			(xy 39.37 33.02) (xy 41.91 33.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a1527467-b236-4137-b5ad-8d795236fd33")
+		(uuid "9fd1a70c-bc66-4e1f-a45d-2e79d27954b7")
 	)
 	(wire
 		(pts
-			(xy 194.31 85.09) (xy 189.23 85.09)
+			(xy 134.62 48.26) (xy 129.54 48.26)
 		)
 		(stroke
 			(width 0)
@@ -2972,7 +2827,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 50.8) (xy 139.7 50.8)
+			(xy 39.37 45.72) (xy 41.91 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2982,7 +2837,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 99.06) (xy 151.13 99.06)
+			(xy 77.47 93.98) (xy 93.98 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2992,7 +2847,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 58.42) (xy 137.16 58.42)
+			(xy 41.91 53.34) (xy 39.37 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3002,27 +2857,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 104.14) (xy 77.47 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa2de576-8091-4d4d-9c64-449350587ccd")
-	)
-	(wire
-		(pts
-			(xy 90.17 104.14) (xy 90.17 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad9da1cc-9f50-43e3-8aaf-2d0fbc361779")
-	)
-	(wire
-		(pts
-			(xy 123.19 104.14) (xy 127 104.14)
+			(xy 66.04 99.06) (xy 69.85 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3032,7 +2867,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 45.72) (xy 139.7 45.72)
+			(xy 39.37 40.64) (xy 41.91 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3042,7 +2877,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 74.93) (xy 189.23 74.93)
+			(xy 134.62 38.1) (xy 129.54 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3052,7 +2887,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 69.85) (xy 212.09 69.85)
+			(xy 147.32 33.02) (xy 152.4 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3062,7 +2897,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 104.14) (xy 97.79 104.14)
+			(xy 38.1 99.06) (xy 40.64 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3072,7 +2907,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 67.31) (xy 212.09 67.31)
+			(xy 147.32 30.48) (xy 152.4 30.48)
 		)
 		(stroke
 			(width 0)
@@ -3082,7 +2917,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 106.68) (xy 201.93 114.3)
+			(xy 143.51 68.58) (xy 143.51 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3092,7 +2927,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 40.64) (xy 190.5 40.64)
+			(xy 78.74 35.56) (xy 92.71 35.56)
 		)
 		(stroke
 			(width 0)
@@ -3102,7 +2937,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 83.82) (xy 110.49 83.82)
+			(xy 58.42 78.74) (xy 53.34 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3112,7 +2947,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 40.64) (xy 168.91 40.64)
+			(xy 67.31 35.56) (xy 71.12 35.56)
 		)
 		(stroke
 			(width 0)
@@ -3122,27 +2957,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 93.98) (xy 40.64 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bfbb51fe-fe51-4334-98e7-041157d4cfa2")
-	)
-	(wire
-		(pts
-			(xy 69.85 63.5) (xy 69.85 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c31a7a23-06a0-48c9-aa54-425ea82e9268")
-	)
-	(wire
-		(pts
-			(xy 152.4 26.67) (xy 152.4 22.86)
+			(xy 54.61 21.59) (xy 54.61 17.78)
 		)
 		(stroke
 			(width 0)
@@ -3152,17 +2967,17 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 48.26) (xy 104.14 50.8)
+			(xy 93.98 91.44) (xy 66.04 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c6942b6d-2e1d-49af-88bf-3c077156814d")
+		(uuid "c6807efd-b85c-40df-9553-c2b039e7ba79")
 	)
 	(wire
 		(pts
-			(xy 104.14 48.26) (xy 139.7 48.26)
+			(xy 39.37 43.18) (xy 41.91 43.18)
 		)
 		(stroke
 			(width 0)
@@ -3172,7 +2987,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 43.18) (xy 190.5 43.18)
+			(xy 88.9 38.1) (xy 92.71 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3182,7 +2997,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 83.82) (xy 110.49 81.28)
+			(xy 53.34 78.74) (xy 53.34 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3192,7 +3007,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 35.56) (xy 168.91 35.56)
+			(xy 67.31 30.48) (xy 71.12 30.48)
 		)
 		(stroke
 			(width 0)
@@ -3202,7 +3017,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 48.26) (xy 179.07 48.26)
+			(xy 67.31 43.18) (xy 81.28 43.18)
 		)
 		(stroke
 			(width 0)
@@ -3212,17 +3027,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 72.39) (xy 189.23 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da9a086b-eb7f-4cee-a99a-0b6e46a15732")
-	)
-	(wire
-		(pts
-			(xy 201.93 96.52) (xy 201.93 99.06)
+			(xy 143.51 58.42) (xy 143.51 60.96)
 		)
 		(stroke
 			(width 0)
@@ -3232,7 +3037,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 128.27) (xy 201.93 128.27)
+			(xy 134.62 90.17) (xy 143.51 90.17)
 		)
 		(stroke
 			(width 0)
@@ -3242,7 +3047,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 35.56) (xy 190.5 35.56)
+			(xy 78.74 30.48) (xy 92.71 30.48)
 		)
 		(stroke
 			(width 0)
@@ -3252,7 +3057,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 80.01) (xy 189.23 80.01)
+			(xy 134.62 43.18) (xy 129.54 43.18)
 		)
 		(stroke
 			(width 0)
@@ -3262,7 +3067,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 104.14) (xy 151.13 104.14)
+			(xy 77.47 99.06) (xy 93.98 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3272,7 +3077,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 111.76) (xy 92.71 111.76)
+			(xy 40.64 106.68) (xy 35.56 106.68)
 		)
 		(stroke
 			(width 0)
@@ -3282,7 +3087,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 53.34) (xy 190.5 53.34)
+			(xy 88.9 48.26) (xy 92.71 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3292,17 +3097,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 43.18) (xy 80.01 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ebc622a3-1af3-4e8c-9241-45de5a8c0a1e")
-	)
-	(wire
-		(pts
-			(xy 110.49 86.36) (xy 110.49 83.82)
+			(xy 53.34 81.28) (xy 53.34 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3312,17 +3107,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 38.1) (xy 45.72 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2c90900-fe93-4d21-b98b-ac558fb3b6f0")
-	)
-	(wire
-		(pts
-			(xy 123.19 99.06) (xy 127 99.06)
+			(xy 66.04 93.98) (xy 69.85 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3332,7 +3117,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 93.98) (xy 97.79 93.98)
+			(xy 36.83 88.9) (xy 40.64 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3342,16 +3127,16 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 48.26) (xy 104.14 48.26)
+			(xy 27.94 101.6) (xy 40.64 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fa59f82e-5134-4b14-8b53-63c1983a6dbc")
+		(uuid "f93f8179-18dd-4e98-bec0-21a8783ec674")
 	)
 	(label "GND"
-		(at 212.09 74.93 0)
+		(at 152.4 38.1 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3361,17 +3146,7 @@
 		(uuid "5d9a241a-424f-46af-a3ae-c062c65e9713")
 	)
 	(label "GND"
-		(at 212.09 85.09 0)
-		(effects
-			(font
-				(size 1.05 1.05)
-			)
-			(justify left)
-		)
-		(uuid "5ef6eaa2-db5c-402a-bae8-f7e9dc0442bd")
-	)
-	(label "GND"
-		(at 212.09 69.85 0)
+		(at 152.4 33.02 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3382,7 +3157,7 @@
 	)
 	(global_label "DISP_G2_5V"
 		(shape bidirectional)
-		(at 212.09 72.39 0)
+		(at 152.4 35.56 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3391,7 +3166,7 @@
 		)
 		(uuid "00fc2593-7e8f-4c53-a9e3-4839e6920e50")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 212.09 72.39 180)
+			(at 152.4 35.56 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3404,7 +3179,7 @@
 	)
 	(global_label "DISP_B1"
 		(shape bidirectional)
-		(at 67.31 43.18 180)
+		(at 39.37 35.56 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3413,7 +3188,7 @@
 		)
 		(uuid "01ea284d-9940-4044-b4dc-ddf63e8be07d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 67.31 43.18 0)
+			(at 39.37 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3426,7 +3201,7 @@
 	)
 	(global_label "DISP_OE_N_5V"
 		(shape bidirectional)
-		(at 189.23 85.09 180)
+		(at 129.54 48.26 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3435,7 +3210,7 @@
 		)
 		(uuid "12e1ae02-28bc-4c31-bc6c-bfeca9eab284")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 189.23 85.09 0)
+			(at 129.54 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3448,7 +3223,7 @@
 	)
 	(global_label "DISP_LAT"
 		(shape bidirectional)
-		(at 74.93 104.14 180)
+		(at 38.1 96.52 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3457,7 +3232,7 @@
 		)
 		(uuid "14a0b191-22e6-4c8d-b413-28cb5397cb87")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 74.93 104.14 0)
+			(at 38.1 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3470,7 +3245,7 @@
 	)
 	(global_label "DISP_B2_5V"
 		(shape bidirectional)
-		(at 189.23 74.93 180)
+		(at 129.54 38.1 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3479,7 +3254,7 @@
 		)
 		(uuid "1d96520f-034d-436f-812a-2a51893ff115")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 189.23 74.93 0)
+			(at 129.54 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3492,7 +3267,7 @@
 	)
 	(global_label "DISP_R2_5V"
 		(shape bidirectional)
-		(at 190.5 43.18 0)
+		(at 92.71 38.1 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3501,7 +3276,7 @@
 		)
 		(uuid "20e31d6d-0079-4441-a835-affa4dbbb868")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 190.5 43.18 180)
+			(at 92.71 38.1 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3514,7 +3289,7 @@
 	)
 	(global_label "DISP_G1"
 		(shape bidirectional)
-		(at 55.88 40.64 180)
+		(at 39.37 33.02 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3523,7 +3298,7 @@
 		)
 		(uuid "2e4681e6-d1d6-4b26-91ab-e911014053cb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 55.88 40.64 0)
+			(at 39.37 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3534,9 +3309,9 @@
 			)
 		)
 	)
-	(global_label "+5V_DISPLAY"
+	(global_label "+5V"
 		(shape bidirectional)
-		(at 137.16 58.42 180)
+		(at 39.37 53.34 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3545,7 +3320,7 @@
 		)
 		(uuid "2e6a9210-6a6b-4938-8657-a40ed6850522")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 58.42 0)
+			(at 39.37 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3558,7 +3333,7 @@
 	)
 	(global_label "DISP_R1_5V"
 		(shape bidirectional)
-		(at 189.23 67.31 180)
+		(at 129.54 30.48 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3567,7 +3342,7 @@
 		)
 		(uuid "3274db44-4ad4-4f22-8160-6436e1d8d233")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 189.23 67.31 0)
+			(at 129.54 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3580,7 +3355,7 @@
 	)
 	(global_label "DISP_G2"
 		(shape bidirectional)
-		(at 92.71 48.26 180)
+		(at 39.37 40.64 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3589,7 +3364,29 @@
 		)
 		(uuid "3846b541-79f6-4d0d-8987-99e9a33879ee")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.71 48.26 0)
+			(at 39.37 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DISP_D_5V"
+		(shape bidirectional)
+		(at 93.98 91.44 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "3ad9466f-838d-4dcc-9d65-74b315620b61")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 93.98 91.44 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3602,7 +3399,7 @@
 	)
 	(global_label "DISP_OE_N"
 		(shape bidirectional)
-		(at 90.17 106.68 180)
+		(at 38.1 99.06 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3611,7 +3408,7 @@
 		)
 		(uuid "3c8dfce6-6646-47b5-a397-5a781d412afe")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 90.17 106.68 0)
+			(at 38.1 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3624,7 +3421,7 @@
 	)
 	(global_label "DISP_G2_5V"
 		(shape bidirectional)
-		(at 190.5 45.72 0)
+		(at 92.71 40.64 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3633,7 +3430,7 @@
 		)
 		(uuid "3e2dd13e-b03d-4bb6-bb5e-b10fe92e5f39")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 190.5 45.72 180)
+			(at 92.71 40.64 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3644,9 +3441,9 @@
 			)
 		)
 	)
-	(global_label "+5V_DISPLAY"
+	(global_label "+5V"
 		(shape bidirectional)
-		(at 201.93 96.52 180)
+		(at 143.51 58.42 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3655,7 +3452,7 @@
 		)
 		(uuid "4296c941-5daf-4a57-9cba-8a5fb4fb50bb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 201.93 96.52 0)
+			(at 143.51 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3668,7 +3465,7 @@
 	)
 	(global_label "DISP_G1_5V"
 		(shape bidirectional)
-		(at 190.5 38.1 0)
+		(at 92.71 33.02 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3677,7 +3474,7 @@
 		)
 		(uuid "43e02295-c48a-428b-9f45-ff188d6a0cbd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 190.5 38.1 180)
+			(at 92.71 33.02 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3688,9 +3485,9 @@
 			)
 		)
 	)
-	(global_label "+5V_DISPLAY"
+	(global_label "+5V"
 		(shape bidirectional)
-		(at 95.25 116.84 180)
+		(at 38.1 111.76 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3699,7 +3496,7 @@
 		)
 		(uuid "52d99dd7-2463-44a8-aea4-250b7a2562fb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 95.25 116.84 0)
+			(at 38.1 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3712,7 +3509,7 @@
 	)
 	(global_label "DISP_B2"
 		(shape bidirectional)
-		(at 104.14 50.8 180)
+		(at 39.37 43.18 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3721,7 +3518,7 @@
 		)
 		(uuid "535a51eb-c1fb-4878-8deb-290e0f7fb93f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 104.14 50.8 0)
+			(at 39.37 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3734,7 +3531,7 @@
 	)
 	(global_label "DISP_B1_5V"
 		(shape bidirectional)
-		(at 190.5 40.64 0)
+		(at 92.71 35.56 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3743,7 +3540,7 @@
 		)
 		(uuid "559e87ea-639b-4980-8923-0ca87eab0cc3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 190.5 40.64 180)
+			(at 92.71 35.56 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3756,7 +3553,7 @@
 	)
 	(global_label "DISP_B_5V"
 		(shape bidirectional)
-		(at 190.5 53.34 0)
+		(at 92.71 48.26 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3765,7 +3562,7 @@
 		)
 		(uuid "5affb2be-70ba-4122-b131-9ce76bf773f5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 190.5 53.34 180)
+			(at 92.71 48.26 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3778,7 +3575,7 @@
 	)
 	(global_label "DISP_C_5V"
 		(shape bidirectional)
-		(at 151.13 93.98 0)
+		(at 93.98 88.9 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3787,7 +3584,7 @@
 		)
 		(uuid "60f3a73d-32d3-472b-9f3a-4191aa639e9a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.13 93.98 180)
+			(at 93.98 88.9 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3800,7 +3597,7 @@
 	)
 	(global_label "DISP_LAT_5V"
 		(shape bidirectional)
-		(at 212.09 82.55 0)
+		(at 152.4 45.72 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3809,7 +3606,7 @@
 		)
 		(uuid "60fdc40a-17cd-4ef5-a389-7b5ef1a9a6e9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 212.09 82.55 180)
+			(at 152.4 45.72 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3822,7 +3619,7 @@
 	)
 	(global_label "DISP_G1_5V"
 		(shape bidirectional)
-		(at 212.09 67.31 0)
+		(at 152.4 30.48 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3831,7 +3628,7 @@
 		)
 		(uuid "62d16b70-a393-4b5f-9a32-4b88066b9f64")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 212.09 67.31 180)
+			(at 152.4 30.48 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3844,7 +3641,7 @@
 	)
 	(global_label "DISP_BUF_OE_N"
 		(shape bidirectional)
-		(at 138.43 60.96 180)
+		(at 40.64 55.88 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3853,7 +3650,7 @@
 		)
 		(uuid "6c81137f-a5e9-4e89-b4d5-60ff9c37229c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 138.43 60.96 0)
+			(at 40.64 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3866,7 +3663,7 @@
 	)
 	(global_label "DISP_LAT_5V"
 		(shape bidirectional)
-		(at 151.13 101.6 0)
+		(at 93.98 96.52 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3875,7 +3672,7 @@
 		)
 		(uuid "6dcd6065-0411-4508-9bf7-6a920b100d75")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.13 101.6 180)
+			(at 93.98 96.52 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3888,7 +3685,7 @@
 	)
 	(global_label "DISP_CLK_5V"
 		(shape bidirectional)
-		(at 189.23 82.55 180)
+		(at 129.54 45.72 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3897,7 +3694,7 @@
 		)
 		(uuid "754ea12f-8c75-48e5-8346-aa036535927a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 189.23 82.55 0)
+			(at 129.54 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3910,7 +3707,7 @@
 	)
 	(global_label "DISP_C"
 		(shape bidirectional)
-		(at 50.8 96.52 180)
+		(at 36.83 88.9 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3919,7 +3716,7 @@
 		)
 		(uuid "7725d5c6-ee63-41ca-a0cd-a05a8b820704")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 50.8 96.52 0)
+			(at 36.83 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3932,7 +3729,7 @@
 	)
 	(global_label "DISP_C_5V"
 		(shape bidirectional)
-		(at 189.23 80.01 180)
+		(at 129.54 43.18 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3941,7 +3738,7 @@
 		)
 		(uuid "7823c2d8-0dc8-4e82-9768-c2f5b39d0b9c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 189.23 80.01 0)
+			(at 129.54 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3954,7 +3751,7 @@
 	)
 	(global_label "DISP_A_5V"
 		(shape bidirectional)
-		(at 189.23 77.47 180)
+		(at 129.54 40.64 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3963,7 +3760,7 @@
 		)
 		(uuid "7b435506-29ad-4365-8ada-1b7623550ef2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 189.23 77.47 0)
+			(at 129.54 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3976,7 +3773,7 @@
 	)
 	(global_label "DISP_R2_5V"
 		(shape bidirectional)
-		(at 189.23 72.39 180)
+		(at 129.54 35.56 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -3985,7 +3782,7 @@
 		)
 		(uuid "8441afab-df11-47fb-986a-5ce902ee0876")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 189.23 72.39 0)
+			(at 129.54 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3998,7 +3795,7 @@
 	)
 	(global_label "DISP_B2_5V"
 		(shape bidirectional)
-		(at 190.5 48.26 0)
+		(at 92.71 43.18 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -4007,7 +3804,7 @@
 		)
 		(uuid "9a1e1d97-145f-4176-bf6f-0257b41390b6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 190.5 48.26 180)
+			(at 92.71 43.18 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4020,7 +3817,7 @@
 	)
 	(global_label "DISP_B_5V"
 		(shape bidirectional)
-		(at 212.09 77.47 0)
+		(at 152.4 40.64 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -4029,7 +3826,7 @@
 		)
 		(uuid "9d8284dd-0052-4bd6-86f1-3ad639f3b044")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 212.09 77.47 180)
+			(at 152.4 40.64 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4042,7 +3839,7 @@
 	)
 	(global_label "DISP_BUF_OE_N"
 		(shape bidirectional)
-		(at 96.52 119.38 180)
+		(at 39.37 114.3 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -4051,7 +3848,7 @@
 		)
 		(uuid "a1dd1944-46da-425e-8c70-fc1c13ff2be4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.52 119.38 0)
+			(at 39.37 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4064,7 +3861,7 @@
 	)
 	(global_label "DISP_A_5V"
 		(shape bidirectional)
-		(at 190.5 50.8 0)
+		(at 92.71 45.72 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -4073,7 +3870,7 @@
 		)
 		(uuid "a70b7633-7b98-4484-96d4-49e40711bfe3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 190.5 50.8 180)
+			(at 92.71 45.72 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4086,7 +3883,7 @@
 	)
 	(global_label "DISP_R1_5V"
 		(shape bidirectional)
-		(at 190.5 35.56 0)
+		(at 92.71 30.48 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -4095,7 +3892,7 @@
 		)
 		(uuid "a749c07e-ad7d-4630-922f-3f317ea2e5ef")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 190.5 35.56 180)
+			(at 92.71 30.48 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4106,9 +3903,9 @@
 			)
 		)
 	)
-	(global_label "+5V_DISPLAY"
+	(global_label "+5V"
 		(shape bidirectional)
-		(at 148.59 107.95 180)
+		(at 86.36 59.69 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -4117,7 +3914,7 @@
 		)
 		(uuid "ab76a591-2823-49ee-b692-39a700b5bcb6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 148.59 107.95 0)
+			(at 86.36 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4130,7 +3927,7 @@
 	)
 	(global_label "DISP_B1_5V"
 		(shape bidirectional)
-		(at 189.23 69.85 180)
+		(at 129.54 33.02 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -4139,7 +3936,7 @@
 		)
 		(uuid "acc4ec0c-de10-4ced-8e23-95c9d1cfa8d7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 189.23 69.85 0)
+			(at 129.54 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4152,7 +3949,7 @@
 	)
 	(global_label "DISP_OE_N_5V"
 		(shape bidirectional)
-		(at 151.13 104.14 0)
+		(at 93.98 99.06 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -4161,7 +3958,7 @@
 		)
 		(uuid "accc663d-4b53-444e-8dc9-1bc1165135fa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.13 104.14 180)
+			(at 93.98 99.06 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4174,7 +3971,7 @@
 	)
 	(global_label "DISP_OE_N_5V"
 		(shape bidirectional)
-		(at 148.59 125.73 0)
+		(at 86.36 77.47 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -4183,7 +3980,7 @@
 		)
 		(uuid "adc3fbc9-f67b-4c68-8bf1-a479cd70da99")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 148.59 125.73 0)
+			(at 86.36 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4196,7 +3993,7 @@
 	)
 	(global_label "DISP_CLK_5V"
 		(shape bidirectional)
-		(at 151.13 99.06 0)
+		(at 93.98 93.98 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -4205,7 +4002,7 @@
 		)
 		(uuid "b941bb4d-9fce-4ba6-9019-7aca93460b63")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.13 99.06 180)
+			(at 93.98 93.98 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4218,7 +4015,7 @@
 	)
 	(global_label "DISP_CLK"
 		(shape bidirectional)
-		(at 62.23 101.6 180)
+		(at 38.1 93.98 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -4227,7 +4024,7 @@
 		)
 		(uuid "bb4f4290-a1d1-40fb-8ccb-5d854dfa53f7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.23 101.6 0)
+			(at 38.1 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4240,7 +4037,7 @@
 	)
 	(global_label "DISP_R2"
 		(shape bidirectional)
-		(at 80.01 45.72 180)
+		(at 39.37 38.1 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -4249,7 +4046,7 @@
 		)
 		(uuid "bd64b935-494b-4cd1-952a-33343183f0f7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 80.01 45.72 0)
+			(at 39.37 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4260,9 +4057,31 @@
 			)
 		)
 	)
-	(global_label "+5V_DISPLAY"
+	(global_label "DISP_D"
 		(shape bidirectional)
-		(at 110.49 81.28 180)
+		(at 36.83 91.44 180)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify right)
+		)
+		(uuid "cdd7c8b2-50cd-446c-8d6c-844ffd6661e7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 36.83 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape bidirectional)
+		(at 53.34 76.2 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -4271,7 +4090,7 @@
 		)
 		(uuid "d575ba52-2781-4028-98e0-92bacc00e365")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.49 81.28 0)
+			(at 53.34 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4284,7 +4103,7 @@
 	)
 	(global_label "DISP_ENABLE"
 		(shape bidirectional)
-		(at 189.23 119.38 180)
+		(at 130.81 81.28 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -4293,7 +4112,7 @@
 		)
 		(uuid "d733899a-8e27-49f8-add6-2d87f3d568b5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 189.23 119.38 0)
+			(at 130.81 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4306,7 +4125,7 @@
 	)
 	(global_label "DISP_B"
 		(shape bidirectional)
-		(at 138.43 55.88 180)
+		(at 40.64 50.8 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -4315,7 +4134,7 @@
 		)
 		(uuid "d8e1252b-9187-4adb-8d84-5e3fef63c158")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 138.43 55.88 0)
+			(at 40.64 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4326,9 +4145,9 @@
 			)
 		)
 	)
-	(global_label "+5V_DISPLAY"
+	(global_label "+5V"
 		(shape bidirectional)
-		(at 152.4 22.86 180)
+		(at 54.61 17.78 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -4337,7 +4156,7 @@
 		)
 		(uuid "ea41fec0-4f67-40ac-9a4c-d15ded881cb0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 152.4 22.86 0)
+			(at 54.61 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4350,7 +4169,7 @@
 	)
 	(global_label "DISP_A"
 		(shape bidirectional)
-		(at 114.3 53.34 180)
+		(at 39.37 45.72 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -4359,7 +4178,7 @@
 		)
 		(uuid "f1893487-4490-45fa-a0b8-316794c5152b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 114.3 53.34 0)
+			(at 39.37 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4372,7 +4191,7 @@
 	)
 	(global_label "DISP_BUF_OE_N"
 		(shape bidirectional)
-		(at 201.93 110.49 0)
+		(at 143.51 72.39 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -4381,7 +4200,29 @@
 		)
 		(uuid "f29e7162-6cd1-48f1-a936-d88211b0455b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 201.93 110.49 0)
+			(at 143.51 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DISP_D_5V"
+		(shape bidirectional)
+		(at 152.4 43.18 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "f75c31e5-a645-4d4a-9f7b-a1bac4977116")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 152.4 43.18 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4394,7 +4235,7 @@
 	)
 	(global_label "DISP_R1"
 		(shape bidirectional)
-		(at 43.18 38.1 180)
+		(at 39.37 30.48 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -4403,252 +4244,20 @@
 		)
 		(uuid "fe6b8a80-289c-4610-bf3d-50b81c6dc787")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 43.18 38.1 0)
+			(at 39.37 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 63.5 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "04fd266e-b0e1-4f57-b3d0-f0abc25073cc")
-		(property "Reference" "#PWR0075"
-			(at 63.5 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 63.5 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 67.5 120.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 67.5 123 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 63.5 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c502dbe1-919d-4fef-b0e2-bba19da83b2c")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "#PWR0075")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 33.02 59.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "083f1e50-4b43-4a13-9da1-7e4f9241af04")
-		(property "Reference" "R601"
-			(at 36.52 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 36.52 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 37.02 60.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 37.02 63.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 33.02 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 37.02 65.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC1206FR-07100KL"
-			(at 37.02 68.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey" "311-100KFRCT-ND"
-			(at 37.02 70.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-07100KL/731439"
-			(at 37.02 73.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 37.02 76.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Assembly" "On PCB"
-			(at 37.02 78.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "7a8aa1e5-cf87-4381-a504-869a8df912fd")
-		)
-		(pin "2"
-			(uuid "50e280c1-568e-4161-8d63-509d116c52a8")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "R601")
-					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 161.29 26.67 90)
+		(at 63.5 21.59 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4658,7 +4267,7 @@
 		(dnp no)
 		(uuid "113ac542-8c18-45e5-8416-f59352b17b6a")
 		(property "Reference" "C30"
-			(at 159.075 19.685 90)
+			(at 61.285 14.605 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4669,7 +4278,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 159.075 22.225 90)
+			(at 61.285 17.145 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4680,7 +4289,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 162.37 22.67 0)
+			(at 64.58 17.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4692,7 +4301,7 @@
 			)
 		)
 		(property "Datasheet" "https://search.kemet.com/component-documentation/download/specsheet/C1206C104K5RACTU"
-			(at 164.91 22.67 0)
+			(at 67.12 17.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4704,7 +4313,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 161.29 26.67 0)
+			(at 63.5 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4714,7 +4323,7 @@
 			)
 		)
 		(property "Manufacturer" "KEMET"
-			(at 167.45 22.67 0)
+			(at 69.66 17.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4726,7 +4335,7 @@
 			)
 		)
 		(property "MPN" "C1206C104K5RACTU"
-			(at 169.99 22.67 0)
+			(at 72.2 17.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4738,7 +4347,7 @@
 			)
 		)
 		(property "DigiKey" "399-C1206C104K5RACTUCT-ND"
-			(at 172.53 22.67 0)
+			(at 74.74 17.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4750,7 +4359,7 @@
 			)
 		)
 		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/kemet/C1206C104K5RACTU/411524"
-			(at 175.07 22.67 0)
+			(at 77.28 17.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4762,7 +4371,7 @@
 			)
 		)
 		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 177.61 22.67 0)
+			(at 79.82 17.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4774,7 +4383,7 @@
 			)
 		)
 		(property "Assembly" "On PCB"
-			(at 180.15 22.67 0)
+			(at 82.36 17.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4802,7 +4411,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 172.72 40.64 90)
+		(at 74.93 35.56 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4812,7 +4421,7 @@
 		(dnp no)
 		(uuid "11772ada-e9c4-47af-8ce7-e14dc693c1b8")
 		(property "Reference" "R503"
-			(at 172.72 39.04 90)
+			(at 74.93 33.96 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4822,7 +4431,7 @@
 			)
 		)
 		(property "Value" "33"
-			(at 172.72 44.14 90)
+			(at 74.93 39.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4833,7 +4442,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 176.72 41.72 90)
+			(at 78.93 36.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4845,7 +4454,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 176.72 44.26 90)
+			(at 78.93 39.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4857,7 +4466,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 172.72 40.64 0)
+			(at 74.93 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4867,7 +4476,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 176.72 46.8 90)
+			(at 78.93 41.72 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4879,7 +4488,7 @@
 			)
 		)
 		(property "MPN" "RC1206FR-0733RL"
-			(at 176.72 49.34 90)
+			(at 78.93 44.26 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4891,7 +4500,7 @@
 			)
 		)
 		(property "DigiKey" "311-33.0FRCT-ND"
-			(at 176.72 51.88 90)
+			(at 78.93 46.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4903,7 +4512,7 @@
 			)
 		)
 		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-0733RL/728818"
-			(at 176.72 54.42 90)
+			(at 78.93 49.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4915,7 +4524,7 @@
 			)
 		)
 		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 176.72 56.96 90)
+			(at 78.93 51.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4927,7 +4536,7 @@
 			)
 		)
 		(property "Assembly" "On PCB"
-			(at 176.72 59.5 90)
+			(at 78.93 54.42 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4955,7 +4564,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 172.72 50.8 90)
+		(at 74.93 45.72 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4965,7 +4574,7 @@
 		(dnp no)
 		(uuid "11c6a4b1-7c45-4fb8-9c77-b623a507f1ea")
 		(property "Reference" "R507"
-			(at 172.72 49.2 90)
+			(at 74.93 44.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4975,7 +4584,7 @@
 			)
 		)
 		(property "Value" "33"
-			(at 172.72 54.3 90)
+			(at 74.93 49.22 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4986,7 +4595,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 176.72 51.88 90)
+			(at 78.93 46.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4998,7 +4607,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 176.72 54.42 90)
+			(at 78.93 49.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5010,7 +4619,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 172.72 50.8 0)
+			(at 74.93 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5020,7 +4629,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 176.72 56.96 90)
+			(at 78.93 51.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5032,7 +4641,7 @@
 			)
 		)
 		(property "MPN" "RC1206FR-0733RL"
-			(at 176.72 59.5 90)
+			(at 78.93 54.42 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5044,7 +4653,7 @@
 			)
 		)
 		(property "DigiKey" "311-33.0FRCT-ND"
-			(at 176.72 62.04 90)
+			(at 78.93 56.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5056,7 +4665,7 @@
 			)
 		)
 		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-0733RL/728818"
-			(at 176.72 64.58 90)
+			(at 78.93 59.5 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5068,7 +4677,7 @@
 			)
 		)
 		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 176.72 67.12 90)
+			(at 78.93 62.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5080,7 +4689,7 @@
 			)
 		)
 		(property "Assembly" "On PCB"
-			(at 176.72 69.66 90)
+			(at 78.93 64.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5107,86 +4716,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 105.41 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "187961c8-4cc0-4412-ac91-dc6f1e6f0c34")
-		(property "Reference" "#PWR0064"
-			(at 105.41 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 105.41 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 109.41 67.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.41 69.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fbaa67e1-38ea-4103-9975-2da0764a2cd8")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "#PWR0064")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Transistor_FET:AO3400A")
-		(at 199.39 119.38 0)
+		(at 140.97 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5196,7 +4727,7 @@
 		(dnp no)
 		(uuid "194b628b-72f5-4056-a7f6-6925b4e81c52")
 		(property "Reference" "Q34"
-			(at 204.47 117.475 0)
+			(at 146.05 79.375 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5207,7 +4738,7 @@
 			)
 		)
 		(property "Value" "AO3400A"
-			(at 204.47 119.38 0)
+			(at 146.05 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5218,7 +4749,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 203.39 120.46 0)
+			(at 144.97 82.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5230,7 +4761,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.aosmd.com/res/data_sheets/AO3400A.pdf"
-			(at 203.39 123 0)
+			(at 144.97 84.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5242,7 +4773,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 199.39 119.38 0)
+			(at 140.97 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5252,7 +4783,7 @@
 			)
 		)
 		(property "Manufacturer" "Alpha & Omega Semiconductor"
-			(at 203.39 125.54 0)
+			(at 144.97 87.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5264,7 +4795,7 @@
 			)
 		)
 		(property "MPN" "AO3400A"
-			(at 203.39 128.08 0)
+			(at 144.97 89.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5276,7 +4807,7 @@
 			)
 		)
 		(property "DigiKey" "785-1000-1-ND"
-			(at 203.39 130.62 0)
+			(at 144.97 92.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5288,7 +4819,7 @@
 			)
 		)
 		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/alpha-omega-semiconductor-inc/AO3400A/1855942"
-			(at 203.39 133.16 0)
+			(at 144.97 95.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5300,7 +4831,7 @@
 			)
 		)
 		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 203.39 135.7 0)
+			(at 144.97 97.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5312,7 +4843,7 @@
 			)
 		)
 		(property "Assembly" "On PCB; display buffer enable, GPIO9 HIGH enables"
-			(at 203.39 138.24 0)
+			(at 144.97 100.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5343,471 +4874,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 50.8 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1aaabbcf-e18b-48cd-bc28-02ed909b3d33")
-		(property "Reference" "#PWR0074"
-			(at 50.8 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 50.8 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 54.8 120.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 54.8 123 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 50.8 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9c74c940-7776-4616-af97-f496d4daacc3")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "#PWR0074")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 57.15 59.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1c671f4d-2322-459c-a00f-2a745145ac39")
-		(property "Reference" "R603"
-			(at 60.65 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 60.65 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 61.15 60.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 61.15 63.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 57.15 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 61.15 65.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC1206FR-07100KL"
-			(at 61.15 68.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey" "311-100KFRCT-ND"
-			(at 61.15 70.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-07100KL/731439"
-			(at 61.15 73.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 61.15 76.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Assembly" "On PCB"
-			(at 61.15 78.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2"
-			(uuid "80df1d65-794d-4383-becb-2e475756f05d")
-		)
-		(pin "1"
-			(uuid "c0c72022-1fa5-4e4f-a153-a7c2aed68e18")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "R603")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 212.09 80.01 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2655ecbe-453a-4396-be44-1b7ee53a332a")
-		(property "Reference" "#PWR0401"
-			(at 212.09 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 212.09 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 216.09 81.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 216.09 83.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 212.09 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ec384860-e970-4646-bca6-24412e54bf94")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "#PWR0401")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 63.5 113.03 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "29184922-89cd-48b1-855f-b3a1246a90f0")
-		(property "Reference" "R612"
-			(at 67 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 67 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 67.5 114.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 67.5 116.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 63.5 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 67.5 119.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC1206FR-07100KL"
-			(at 67.5 121.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey" "311-100KFRCT-ND"
-			(at 67.5 124.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-07100KL/731439"
-			(at 67.5 126.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 67.5 129.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Assembly" "On PCB"
-			(at 67.5 131.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2"
-			(uuid "c1c8f589-262f-4bac-ba1d-120f865665d4")
-		)
-		(pin "1"
-			(uuid "1d61e700-b5f0-43c5-9f1a-fd81c7e2ea5f")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "R612")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 165.1 26.67 90)
+		(at 67.31 21.59 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5817,7 +4884,7 @@
 		(dnp no)
 		(uuid "2931b2d0-df18-4694-82a0-00ca9a2f888d")
 		(property "Reference" "#PWR0057"
-			(at 171.45 26.67 0)
+			(at 73.66 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5828,7 +4895,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 168.91 26.67 0)
+			(at 71.12 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5838,7 +4905,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 166.18 22.67 0)
+			(at 68.39 17.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5850,7 +4917,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.72 22.67 0)
+			(at 70.93 17.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5862,7 +4929,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 165.1 26.67 0)
+			(at 67.31 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5885,85 +4952,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 93.98 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "30665a89-7c67-4ef2-a07b-c7e1d365eb21")
-		(property "Reference" "#PWR0063"
-			(at 93.98 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 93.98 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 97.98 67.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 97.98 69.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 93.98 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "47cb8154-295c-428e-8ec3-0243b6389059")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "#PWR0063")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 201.93 129.54 0)
+		(at 143.51 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5973,7 +4962,7 @@
 		(dnp no)
 		(uuid "31f6d3f5-bc7e-405a-a889-0fb9112c1e75")
 		(property "Reference" "#PWR0403"
-			(at 201.93 135.89 0)
+			(at 143.51 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5984,7 +4973,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 201.93 133.35 0)
+			(at 143.51 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5994,7 +4983,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.93 130.62 0)
+			(at 147.51 92.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6006,7 +4995,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.93 133.16 0)
+			(at 147.51 95.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6018,7 +5007,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 201.93 129.54 0)
+			(at 143.51 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6041,7 +5030,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 92.71 111.76 270)
+		(at 35.56 106.68 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6051,7 +5040,7 @@
 		(dnp no)
 		(uuid "3543164b-7baf-4e4f-943c-7bf18c2f08a7")
 		(property "Reference" "#PWR0079"
-			(at 86.36 111.76 0)
+			(at 29.21 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6062,7 +5051,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 88.9 111.76 0)
+			(at 31.75 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6072,7 +5061,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.63 115.76 0)
+			(at 34.48 110.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6084,7 +5073,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 89.09 115.76 0)
+			(at 31.94 110.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6096,7 +5085,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 92.71 111.76 0)
+			(at 35.56 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6119,7 +5108,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 201.93 102.87 0)
+		(at 143.51 64.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6129,7 +5118,7 @@
 		(dnp no)
 		(uuid "3b79b8e9-cf25-47aa-a901-fce6c192e38a")
 		(property "Reference" "R510"
-			(at 205.43 101.6 0)
+			(at 147.01 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6140,7 +5129,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 205.43 104.14 0)
+			(at 147.01 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6151,7 +5140,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 205.93 103.95 0)
+			(at 147.51 65.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6163,7 +5152,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 205.93 106.49 0)
+			(at 147.51 68.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6175,7 +5164,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 201.93 102.87 0)
+			(at 143.51 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6185,7 +5174,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 205.93 109.03 0)
+			(at 147.51 70.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6197,7 +5186,7 @@
 			)
 		)
 		(property "MPN" "RC1206FR-0710KL"
-			(at 205.93 111.57 0)
+			(at 147.51 73.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6209,7 +5198,7 @@
 			)
 		)
 		(property "DigiKey" "311-10.0KFRCT-ND"
-			(at 205.93 114.11 0)
+			(at 147.51 76.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6221,7 +5210,7 @@
 			)
 		)
 		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-0710KL/728483"
-			(at 205.93 116.65 0)
+			(at 147.51 78.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6233,7 +5222,7 @@
 			)
 		)
 		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 205.93 119.19 0)
+			(at 147.51 81.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6245,7 +5234,7 @@
 			)
 		)
 		(property "Assembly" "On PCB"
-			(at 205.93 121.73 0)
+			(at 147.51 83.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6273,161 +5262,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 45.72 59.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "43e8e9e5-31fe-4d4a-a3a8-869d8f8100a0")
-		(property "Reference" "R602"
-			(at 49.22 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 49.22 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 49.72 60.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 49.72 63.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 45.72 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 49.72 65.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC1206FR-07100KL"
-			(at 49.72 68.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey" "311-100KFRCT-ND"
-			(at 49.72 70.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-07100KL/731439"
-			(at 49.72 73.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 49.72 76.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Assembly" "On PCB"
-			(at 49.72 78.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "ab50c5ed-271d-40a5-b27c-4783a64f5d6c")
-		)
-		(pin "2"
-			(uuid "a5777043-d947-43ee-a7a9-381255db45ca")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "R602")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 182.88 48.26 90)
+		(at 85.09 43.18 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6437,7 +5272,7 @@
 		(dnp no)
 		(uuid "4b9e1d6c-cd4d-4cc9-a5e3-a40ccf1d7d4c")
 		(property "Reference" "R506"
-			(at 182.88 46.66 90)
+			(at 85.09 41.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6447,7 +5282,7 @@
 			)
 		)
 		(property "Value" "33"
-			(at 182.88 51.76 90)
+			(at 85.09 46.68 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6458,7 +5293,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 186.88 49.34 90)
+			(at 89.09 44.26 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6470,7 +5305,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 186.88 51.88 90)
+			(at 89.09 46.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6482,7 +5317,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 182.88 48.26 0)
+			(at 85.09 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6492,7 +5327,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 186.88 54.42 90)
+			(at 89.09 49.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6504,7 +5339,7 @@
 			)
 		)
 		(property "MPN" "RC1206FR-0733RL"
-			(at 186.88 56.96 90)
+			(at 89.09 51.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6516,7 +5351,7 @@
 			)
 		)
 		(property "DigiKey" "311-33.0FRCT-ND"
-			(at 186.88 59.5 90)
+			(at 89.09 54.42 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6528,7 +5363,7 @@
 			)
 		)
 		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-0733RL/728818"
-			(at 186.88 62.04 90)
+			(at 89.09 56.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6540,7 +5375,7 @@
 			)
 		)
 		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 186.88 64.58 90)
+			(at 89.09 59.5 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6552,7 +5387,7 @@
 			)
 		)
 		(property "Assembly" "On PCB"
-			(at 186.88 67.12 90)
+			(at 89.09 62.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6580,7 +5415,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 95.25 109.22 270)
+		(at 147.32 48.26 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6588,9 +5423,9 @@
 		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6214a7d0-b5c3-4249-83c0-9f50c0e2405b")
-		(property "Reference" "#PWR0078"
-			(at 88.9 109.22 0)
+		(uuid "4d3c62c7-b316-408a-b0a9-9600d42de16c")
+		(property "Reference" "#PWR0404"
+			(at 153.67 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6601,7 +5436,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 91.948 108.712 0)
+			(at 151.13 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6611,7 +5446,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 94.17 113.22 0)
+			(at 148.4 44.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6623,7 +5458,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.63 113.22 0)
+			(at 150.94 44.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6635,7 +5470,85 @@
 			)
 		)
 		(property "Description" ""
-			(at 95.25 109.22 0)
+			(at 147.32 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c6ca772-e66a-42dc-aaa5-c16bfded5cc6")
+		)
+		(instances
+			(project "IEEEArcade"
+				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
+					(reference "#PWR0404")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 31.75 104.14 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6214a7d0-b5c3-4249-83c0-9f50c0e2405b")
+		(property "Reference" "#PWR0078"
+			(at 25.4 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 28.448 103.632 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.67 108.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 28.13 108.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 31.75 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6658,7 +5571,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 130.81 99.06 90)
+		(at 73.66 93.98 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6668,7 +5581,7 @@
 		(dnp no)
 		(uuid "67885f15-96a4-4320-a0b1-4f9b21824b86")
 		(property "Reference" "R511"
-			(at 130.81 97.46 90)
+			(at 73.66 92.38 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6678,7 +5591,7 @@
 			)
 		)
 		(property "Value" "33"
-			(at 130.81 102.56 90)
+			(at 73.66 97.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6689,7 +5602,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 134.81 100.14 90)
+			(at 77.66 95.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6701,7 +5614,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 134.81 102.68 90)
+			(at 77.66 97.6 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6713,7 +5626,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 130.81 99.06 0)
+			(at 73.66 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6723,7 +5636,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 134.81 105.22 90)
+			(at 77.66 100.14 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6735,7 +5648,7 @@
 			)
 		)
 		(property "MPN" "RC1206FR-0733RL"
-			(at 134.81 107.76 90)
+			(at 77.66 102.68 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6747,7 +5660,7 @@
 			)
 		)
 		(property "DigiKey" "311-33.0FRCT-ND"
-			(at 134.81 110.3 90)
+			(at 77.66 105.22 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6759,7 +5672,7 @@
 			)
 		)
 		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-0733RL/728818"
-			(at 134.81 112.84 90)
+			(at 77.66 107.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6771,7 +5684,7 @@
 			)
 		)
 		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 134.81 115.38 90)
+			(at 77.66 110.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6783,7 +5696,7 @@
 			)
 		)
 		(property "Assembly" "On PCB"
-			(at 134.81 117.92 90)
+			(at 77.66 112.84 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6811,315 +5724,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 69.85 59.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "67a72d8d-26c7-483f-9846-89024d013b5a")
-		(property "Reference" "R604"
-			(at 73.35 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 73.35 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 73.85 60.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 73.85 63.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 69.85 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 73.85 65.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC1206FR-07100KL"
-			(at 73.85 68.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey" "311-100KFRCT-ND"
-			(at 73.85 70.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-07100KL/731439"
-			(at 73.85 73.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 73.85 76.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Assembly" "On PCB"
-			(at 73.85 78.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "47764a30-3709-4680-ada1-739a34fe7503")
-		)
-		(pin "2"
-			(uuid "c0d428f2-6bfc-48ac-9f29-a2c2ed1d9589")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "R604")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 77.47 113.03 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "692c6cc9-4edd-46a9-8b77-1712d1d65cbd")
-		(property "Reference" "R4"
-			(at 80.97 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 80.97 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 81.47 114.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 81.47 116.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 77.47 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 81.47 119.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC1206FR-0710KL"
-			(at 81.47 121.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey" "311-10.0KFRCT-ND"
-			(at 81.47 124.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-0710KL/728483"
-			(at 81.47 126.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 81.47 129.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Assembly" "On PCB"
-			(at 81.47 131.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2"
-			(uuid "6e35cccf-e045-4682-93e0-d8df0d6dc863")
-		)
-		(pin "1"
-			(uuid "b5d65d8f-f7ed-4e13-941a-16cfb0610596")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 130.81 104.14 90)
+		(at 73.66 99.06 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7129,7 +5734,7 @@
 		(dnp no)
 		(uuid "69f62073-a639-418d-8201-1478aa40a791")
 		(property "Reference" "R513"
-			(at 130.81 102.54 90)
+			(at 73.66 97.46 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7139,7 +5744,7 @@
 			)
 		)
 		(property "Value" "33"
-			(at 130.81 107.64 90)
+			(at 73.66 102.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7150,7 +5755,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 134.81 105.22 90)
+			(at 77.66 100.14 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7162,7 +5767,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 134.81 107.76 90)
+			(at 77.66 102.68 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7174,7 +5779,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 130.81 104.14 0)
+			(at 73.66 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7184,7 +5789,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 134.81 110.3 90)
+			(at 77.66 105.22 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7196,7 +5801,7 @@
 			)
 		)
 		(property "MPN" "RC1206FR-0733RL"
-			(at 134.81 112.84 90)
+			(at 77.66 107.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7208,7 +5813,7 @@
 			)
 		)
 		(property "DigiKey" "311-33.0FRCT-ND"
-			(at 134.81 115.38 90)
+			(at 77.66 110.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7220,7 +5825,7 @@
 			)
 		)
 		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-0733RL/728818"
-			(at 134.81 117.92 90)
+			(at 77.66 112.84 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7232,7 +5837,7 @@
 			)
 		)
 		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 134.81 120.46 90)
+			(at 77.66 115.38 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7244,7 +5849,7 @@
 			)
 		)
 		(property "Assembly" "On PCB"
-			(at 134.81 123 90)
+			(at 77.66 117.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7272,7 +5877,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 110.49 127 0)
+		(at 53.34 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7282,7 +5887,7 @@
 		(dnp no)
 		(uuid "6dbf75eb-f145-4b6b-901c-1c6fdb2781cf")
 		(property "Reference" "#PWR0067"
-			(at 110.49 133.35 0)
+			(at 53.34 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7293,7 +5898,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 110.49 130.81 0)
+			(at 53.34 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7303,7 +5908,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 114.49 128.08 0)
+			(at 57.34 123 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7315,7 +5920,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.49 130.62 0)
+			(at 57.34 125.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7327,7 +5932,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 110.49 127 0)
+			(at 53.34 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7349,162 +5954,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 93.98 59.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "70bca3dc-4494-4b48-85db-1bf51e7e3f51")
-		(property "Reference" "R606"
-			(at 97.48 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 97.48 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 97.98 60.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 97.98 63.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 93.98 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 97.98 65.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC1206FR-07100KL"
-			(at 97.98 68.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey" "311-100KFRCT-ND"
-			(at 97.98 70.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-07100KL/731439"
-			(at 97.98 73.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 97.98 76.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Assembly" "On PCB"
-			(at 97.98 78.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "3cc140d8-2e43-4d74-95ce-c23ded1062a3")
-		)
-		(pin "2"
-			(uuid "6610a68b-586b-4a17-a87a-8e2b3aa07e19")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "R606")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Arcade:SN74AHCT245")
-		(at 152.4 48.26 0)
+		(at 54.61 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7514,7 +5965,7 @@
 		(dnp no)
 		(uuid "72704148-dc56-45c1-8558-623ea445d5c5")
 		(property "Reference" "U7"
-			(at 144.78 31.75 0)
+			(at 46.99 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7524,7 +5975,7 @@
 			)
 		)
 		(property "Value" "SN74AHCT245N"
-			(at 155.194 66.294 0)
+			(at 57.404 61.214 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7535,7 +5986,7 @@
 			)
 		)
 		(property "Footprint" "Package_DIP:DIP-20_W7.62mm"
-			(at 156.4 49.34 0)
+			(at 58.61 44.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7547,7 +5998,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct245.pdf"
-			(at 156.4 51.88 0)
+			(at 58.61 46.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7559,7 +6010,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 152.4 48.26 0)
+			(at 54.61 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7569,7 +6020,7 @@
 			)
 		)
 		(property "Manufacturer" "Texas Instruments"
-			(at 156.4 54.42 0)
+			(at 58.61 49.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7581,7 +6032,7 @@
 			)
 		)
 		(property "MPN" "SN74AHCT245N"
-			(at 156.4 56.96 0)
+			(at 58.61 51.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7593,7 +6044,7 @@
 			)
 		)
 		(property "DigiKey" "296-1476-5-ND"
-			(at 156.4 59.5 0)
+			(at 58.61 54.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7605,7 +6056,7 @@
 			)
 		)
 		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/texas-instruments/SN74AHCT245N/277122"
-			(at 156.4 62.04 0)
+			(at 58.61 56.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7617,7 +6068,7 @@
 			)
 		)
 		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 156.4 64.58 0)
+			(at 58.61 59.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7629,7 +6080,7 @@
 			)
 		)
 		(property "Assembly" "On PCB"
-			(at 156.4 67.12 0)
+			(at 58.61 62.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7711,549 +6162,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 69.85 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "76a85432-5386-4d12-a22c-f21e72d02c67")
-		(property "Reference" "#PWR0061"
-			(at 69.85 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 69.85 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 73.85 67.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 73.85 69.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 69.85 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b02bc1f3-208b-4ec9-8093-116a88eae97d")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "#PWR0061")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 115.57 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7848ae32-d72f-49b3-acf2-20d752b56408")
-		(property "Reference" "#PWR0065"
-			(at 115.57 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 115.57 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 119.57 67.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 119.57 69.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 115.57 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c5c814aa-1626-4b1b-ac68-f65e7259460d")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "#PWR0065")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 96.52 96.52 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7e700993-3e9e-4b38-964d-bff6e5770770")
-		(property "Reference" "#PWR0402"
-			(at 90.17 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 92.71 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 95.44 100.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 92.9 100.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 96.52 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d6fdb69b-fc24-4056-a58f-5788ebf68aea")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "#PWR0402")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 50.8 113.03 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "814d62b5-8939-41cc-9e98-f6db3140abef")
-		(property "Reference" "R611"
-			(at 54.3 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 54.3 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 54.8 114.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 54.8 116.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 50.8 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 54.8 119.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC1206FR-07100KL"
-			(at 54.8 121.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey" "311-100KFRCT-ND"
-			(at 54.8 124.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-07100KL/731439"
-			(at 54.8 126.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 54.8 129.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Assembly" "On PCB"
-			(at 54.8 131.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "bf456171-2aea-4535-84b2-cd0244f3208f")
-		)
-		(pin "2"
-			(uuid "653a81d7-f631-426d-a91f-b427090199b5")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "R611")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 82.55 59.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8484e38e-acd5-4000-8f9f-35a2177f5c5a")
-		(property "Reference" "R605"
-			(at 86.05 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 86.05 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 86.55 60.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 86.55 63.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 82.55 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 86.55 65.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC1206FR-07100KL"
-			(at 86.55 68.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey" "311-100KFRCT-ND"
-			(at 86.55 70.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-07100KL/731439"
-			(at 86.55 73.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 86.55 76.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Assembly" "On PCB"
-			(at 86.55 78.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "adba188d-cf2a-4e89-975f-0e59695fad19")
-		)
-		(pin "2"
-			(uuid "2601c85d-3eaf-4a92-afef-21f37159be41")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "R605")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 97.79 106.68 270)
+		(at 27.94 101.6 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8263,7 +6172,7 @@
 		(dnp no)
 		(uuid "8509a04e-eb0d-47f6-b1cf-fb7df31b90b4")
 		(property "Reference" "#PWR0077"
-			(at 91.44 106.68 0)
+			(at 21.59 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8274,7 +6183,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 94.234 106.172 0)
+			(at 24.384 101.092 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8284,7 +6193,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 96.71 110.68 0)
+			(at 26.86 105.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8296,7 +6205,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 94.17 110.68 0)
+			(at 24.32 105.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8308,7 +6217,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 97.79 106.68 0)
+			(at 27.94 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8331,7 +6240,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 148.59 116.84 0)
+		(at 86.36 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8341,7 +6250,7 @@
 		(dnp no)
 		(uuid "854255c3-1aa0-4160-a6f8-04bc49eb8561")
 		(property "Reference" "R514"
-			(at 152.09 115.57 0)
+			(at 89.86 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8352,7 +6261,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 152.09 118.11 0)
+			(at 89.86 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8363,7 +6272,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 152.59 117.92 0)
+			(at 90.36 69.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8375,7 +6284,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 152.59 120.46 0)
+			(at 90.36 72.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8387,7 +6296,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 148.59 116.84 0)
+			(at 86.36 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8397,7 +6306,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 152.59 123 0)
+			(at 90.36 74.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8409,7 +6318,7 @@
 			)
 		)
 		(property "MPN" "RC1206FR-0710KL"
-			(at 152.59 125.54 0)
+			(at 90.36 77.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8421,7 +6330,7 @@
 			)
 		)
 		(property "DigiKey" "311-10.0KFRCT-ND"
-			(at 152.59 128.08 0)
+			(at 90.36 79.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8433,7 +6342,7 @@
 			)
 		)
 		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-0710KL/728483"
-			(at 152.59 130.62 0)
+			(at 90.36 82.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8445,7 +6354,7 @@
 			)
 		)
 		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 152.59 133.16 0)
+			(at 90.36 84.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8457,7 +6366,7 @@
 			)
 		)
 		(property "Assembly" "On PCB; keeps panel OE inactive when buffers disabled"
-			(at 152.59 135.7 0)
+			(at 90.36 87.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8484,8 +6393,83 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 181.61 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "86e70fec-39d3-424c-ab21-8595a2ab196e")
+		(property "Reference" "H3"
+			(at 186.69 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Scoreboard GND lug"
+			(at 170.434 89.916 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
+			(at 181.61 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 181.61 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "00d530b2-7bca-4d6c-9eb2-7955519edcfc")
+		)
+		(instances
+			(project "IEEEArcade"
+				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
-		(at 193.04 123.19 0)
+		(at 134.62 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8495,7 +6479,7 @@
 		(dnp no)
 		(uuid "8f4c531f-cb7f-4c08-b901-824e4eb1be65")
 		(property "Reference" "R613"
-			(at 186.69 122.428 0)
+			(at 128.27 84.328 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8506,7 +6490,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 186.69 124.46 0)
+			(at 128.27 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8517,7 +6501,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 197.04 124.27 0)
+			(at 138.62 86.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8529,7 +6513,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 197.04 126.81 0)
+			(at 138.62 88.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8541,7 +6525,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 193.04 123.19 0)
+			(at 134.62 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8551,7 +6535,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 197.04 129.35 0)
+			(at 138.62 91.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8563,7 +6547,7 @@
 			)
 		)
 		(property "MPN" "RC1206FR-07100KL"
-			(at 197.04 131.89 0)
+			(at 138.62 93.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8575,7 +6559,7 @@
 			)
 		)
 		(property "DigiKey" "311-100KFRCT-ND"
-			(at 197.04 134.43 0)
+			(at 138.62 96.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8587,7 +6571,7 @@
 			)
 		)
 		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-07100KL/731439"
-			(at 197.04 136.97 0)
+			(at 138.62 98.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8599,7 +6583,7 @@
 			)
 		)
 		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 197.04 139.51 0)
+			(at 138.62 101.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8611,7 +6595,7 @@
 			)
 		)
 		(property "Assembly" "On PCB"
-			(at 197.04 142.05 0)
+			(at 138.62 103.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8639,85 +6623,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 57.15 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8fb1877a-d439-4b5a-9114-8e948a2642d4")
-		(property "Reference" "#PWR0060"
-			(at 57.15 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 57.15 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 61.15 67.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 61.15 69.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 57.15 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "90b3a5ec-6666-4a16-a956-0987cd0415a9")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "#PWR0060")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 123.19 83.82 90)
+		(at 66.04 78.74 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8727,7 +6633,7 @@
 		(dnp no)
 		(uuid "92c7724d-e119-4aaf-9b73-d507baf99f68")
 		(property "Reference" "#PWR0071"
-			(at 129.54 83.82 0)
+			(at 72.39 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8738,7 +6644,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 127 83.82 0)
+			(at 69.85 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8748,7 +6654,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.27 79.82 0)
+			(at 67.12 74.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8760,7 +6666,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 126.81 79.82 0)
+			(at 69.66 74.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8772,7 +6678,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 123.19 83.82 0)
+			(at 66.04 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8795,7 +6701,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 182.88 53.34 90)
+		(at 85.09 48.26 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8805,7 +6711,7 @@
 		(dnp no)
 		(uuid "94796004-700b-45a2-882b-11605f2efea3")
 		(property "Reference" "R508"
-			(at 182.88 51.74 90)
+			(at 85.09 46.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8815,7 +6721,7 @@
 			)
 		)
 		(property "Value" "33"
-			(at 182.88 56.84 90)
+			(at 85.09 51.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8826,7 +6732,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 186.88 54.42 90)
+			(at 89.09 49.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8838,7 +6744,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 186.88 56.96 90)
+			(at 89.09 51.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8850,7 +6756,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 182.88 53.34 0)
+			(at 85.09 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8860,7 +6766,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 186.88 59.5 90)
+			(at 89.09 54.42 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8872,7 +6778,7 @@
 			)
 		)
 		(property "MPN" "RC1206FR-0733RL"
-			(at 186.88 62.04 90)
+			(at 89.09 56.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8884,7 +6790,7 @@
 			)
 		)
 		(property "DigiKey" "311-33.0FRCT-ND"
-			(at 186.88 64.58 90)
+			(at 89.09 59.5 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8896,7 +6802,7 @@
 			)
 		)
 		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-0733RL/728818"
-			(at 186.88 67.12 90)
+			(at 89.09 62.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8908,7 +6814,7 @@
 			)
 		)
 		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 186.88 69.66 90)
+			(at 89.09 64.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8920,7 +6826,7 @@
 			)
 		)
 		(property "Assembly" "On PCB"
-			(at 186.88 72.2 90)
+			(at 89.09 67.12 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8948,7 +6854,7 @@
 	)
 	(symbol
 		(lib_id "Arcade:N2516_6002_RB")
-		(at 199.39 74.93 0)
+		(at 139.7 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8958,7 +6864,7 @@
 		(dnp no)
 		(uuid "96becf24-6f1f-4bc0-bcb7-4fc0b7ba2410")
 		(property "Reference" "J3"
-			(at 200.66 64.77 0)
+			(at 140.97 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8967,8 +6873,8 @@
 				)
 			)
 		)
-		(property "Value" "HUB75 / ABC / pin12 GND"
-			(at 200.66 87.63 0)
+		(property "Value" "Scoreboard"
+			(at 140.97 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8978,7 +6884,7 @@
 			)
 		)
 		(property "Footprint" "Arcade:IDC_3M_N2516_2x08"
-			(at 203.39 76.01 0)
+			(at 143.7 39.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8990,7 +6896,7 @@
 			)
 		)
 		(property "Datasheet" "https://multimedia.3m.com/mws/media/330367O/3m-four-wall-header-2500-series-ts-0770.pdf"
-			(at 203.39 78.55 0)
+			(at 143.7 41.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9002,7 +6908,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 199.39 74.93 0)
+			(at 139.7 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9012,7 +6918,7 @@
 			)
 		)
 		(property "Manufacturer" "3M"
-			(at 203.39 81.09 0)
+			(at 143.7 44.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9024,7 +6930,7 @@
 			)
 		)
 		(property "MPN" "N2516-6002-RB"
-			(at 203.39 83.63 0)
+			(at 143.7 46.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9036,7 +6942,7 @@
 			)
 		)
 		(property "DigiKey" "MHC16K-ND"
-			(at 203.39 86.17 0)
+			(at 143.7 49.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9048,7 +6954,7 @@
 			)
 		)
 		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/3m/N2516-6002-RB/755178"
-			(at 203.39 88.71 0)
+			(at 143.7 51.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9060,7 +6966,7 @@
 			)
 		)
 		(property "Verification" "Signal assignment read from DisplayConnections1.png: pin12 GND, not D; check mating-view pin1 on actual input header"
-			(at 203.39 91.25 0)
+			(at 143.7 54.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9072,7 +6978,7 @@
 			)
 		)
 		(property "Assembly" "16-way straight-through IDC to panel INPUT; OUTPUT header unused for one panel"
-			(at 203.39 93.79 0)
+			(at 143.7 56.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9142,7 +7048,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 182.88 38.1 90)
+		(at 85.09 33.02 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9152,7 +7058,7 @@
 		(dnp no)
 		(uuid "aaeddf02-ebf7-43ff-bd53-00f03c38110e")
 		(property "Reference" "R502"
-			(at 182.88 36.5 90)
+			(at 85.09 31.42 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9162,7 +7068,7 @@
 			)
 		)
 		(property "Value" "33"
-			(at 182.88 41.6 90)
+			(at 85.09 36.52 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9173,7 +7079,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 186.88 39.18 90)
+			(at 89.09 34.1 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9185,7 +7091,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 186.88 41.72 90)
+			(at 89.09 36.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9197,7 +7103,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 182.88 38.1 0)
+			(at 85.09 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9207,7 +7113,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 186.88 44.26 90)
+			(at 89.09 39.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9219,7 +7125,7 @@
 			)
 		)
 		(property "MPN" "RC1206FR-0733RL"
-			(at 186.88 46.8 90)
+			(at 89.09 41.72 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9231,7 +7137,7 @@
 			)
 		)
 		(property "DigiKey" "311-33.0FRCT-ND"
-			(at 186.88 49.34 90)
+			(at 89.09 44.26 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9243,7 +7149,7 @@
 			)
 		)
 		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-0733RL/728818"
-			(at 186.88 51.88 90)
+			(at 89.09 46.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9255,7 +7161,7 @@
 			)
 		)
 		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 186.88 54.42 90)
+			(at 89.09 49.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9267,7 +7173,7 @@
 			)
 		)
 		(property "Assembly" "On PCB"
-			(at 186.88 56.96 90)
+			(at 89.09 51.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9295,7 +7201,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 172.72 45.72 90)
+		(at 74.93 40.64 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9305,7 +7211,7 @@
 		(dnp no)
 		(uuid "ab598ee3-cd28-43eb-b5db-7da458bd5b80")
 		(property "Reference" "R505"
-			(at 172.72 44.12 90)
+			(at 74.93 39.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9315,7 +7221,7 @@
 			)
 		)
 		(property "Value" "33"
-			(at 172.72 49.22 90)
+			(at 74.93 44.14 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9326,7 +7232,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 176.72 46.8 90)
+			(at 78.93 41.72 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9338,7 +7244,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 176.72 49.34 90)
+			(at 78.93 44.26 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9350,7 +7256,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 172.72 45.72 0)
+			(at 74.93 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9360,7 +7266,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 176.72 51.88 90)
+			(at 78.93 46.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9372,7 +7278,7 @@
 			)
 		)
 		(property "MPN" "RC1206FR-0733RL"
-			(at 176.72 54.42 90)
+			(at 78.93 49.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9384,7 +7290,7 @@
 			)
 		)
 		(property "DigiKey" "311-33.0FRCT-ND"
-			(at 176.72 56.96 90)
+			(at 78.93 51.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9396,7 +7302,7 @@
 			)
 		)
 		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-0733RL/728818"
-			(at 176.72 59.5 90)
+			(at 78.93 54.42 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9408,7 +7314,7 @@
 			)
 		)
 		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 176.72 62.04 90)
+			(at 78.93 56.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9420,7 +7326,7 @@
 			)
 		)
 		(property "Assembly" "On PCB"
-			(at 176.72 64.58 90)
+			(at 78.93 59.5 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9448,319 +7354,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 82.55 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "acfbd6e7-06aa-45e3-9cf8-c0c2866cec7f")
-		(property "Reference" "#PWR0062"
-			(at 82.55 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 82.55 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 86.55 67.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.55 69.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 82.55 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bf7403eb-ad61-44a7-a97c-c1f44f549511")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "#PWR0062")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 77.47 120.65 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b0c7827f-116c-4210-83bb-58c741f1394d")
-		(property "Reference" "#PWR0076"
-			(at 77.47 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 77.47 124.206 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 73.47 119.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 73.47 117.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 77.47 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a30676e0-4def-40e1-9f3b-ee058dea5e2d")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "#PWR0076")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 33.02 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b12c8c9c-7c94-4d41-a891-4f6c6c465315")
-		(property "Reference" "#PWR0058"
-			(at 33.02 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 33.02 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 37.02 67.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 37.02 69.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 33.02 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c5e896d2-2b16-4398-a4f7-824bf5c9a154")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "#PWR0058")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 45.72 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bbea43e1-8c84-438a-8759-2e6d04d026f3")
-		(property "Reference" "#PWR0059"
-			(at 45.72 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 45.72 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 49.72 67.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 49.72 69.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 45.72 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a068970c-36e2-4ede-b811-5ae4356d973a")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "#PWR0059")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 152.4 68.58 0)
+		(at 54.61 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9770,7 +7364,7 @@
 		(dnp no)
 		(uuid "c3844d68-e2ad-42f6-8620-e521095fff36")
 		(property "Reference" "#PWR0053"
-			(at 152.4 74.93 0)
+			(at 54.61 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9781,7 +7375,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 152.4 72.39 0)
+			(at 54.61 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9791,7 +7385,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 156.4 69.66 0)
+			(at 58.61 64.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9803,7 +7397,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.4 72.2 0)
+			(at 58.61 67.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9815,7 +7409,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 152.4 68.58 0)
+			(at 54.61 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9838,7 +7432,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 182.88 43.18 90)
+		(at 85.09 38.1 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9848,7 +7442,7 @@
 		(dnp no)
 		(uuid "cf73142c-9a17-45bb-b685-24e6bc629b78")
 		(property "Reference" "R504"
-			(at 182.88 41.58 90)
+			(at 85.09 36.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9858,7 +7452,7 @@
 			)
 		)
 		(property "Value" "33"
-			(at 182.88 46.68 90)
+			(at 85.09 41.6 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9869,7 +7463,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 186.88 44.26 90)
+			(at 89.09 39.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9881,7 +7475,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 186.88 46.8 90)
+			(at 89.09 41.72 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9893,7 +7487,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 182.88 43.18 0)
+			(at 85.09 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9903,7 +7497,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 186.88 49.34 90)
+			(at 89.09 44.26 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9915,7 +7509,7 @@
 			)
 		)
 		(property "MPN" "RC1206FR-0733RL"
-			(at 186.88 51.88 90)
+			(at 89.09 46.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9927,7 +7521,7 @@
 			)
 		)
 		(property "DigiKey" "311-33.0FRCT-ND"
-			(at 186.88 54.42 90)
+			(at 89.09 49.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9939,7 +7533,7 @@
 			)
 		)
 		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-0733RL/728818"
-			(at 186.88 56.96 90)
+			(at 89.09 51.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9951,7 +7545,7 @@
 			)
 		)
 		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 186.88 59.5 90)
+			(at 89.09 54.42 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9963,7 +7557,7 @@
 			)
 		)
 		(property "Assembly" "On PCB"
-			(at 186.88 62.04 90)
+			(at 89.09 56.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9990,40 +7584,18 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 115.57 59.69 0)
+		(lib_id "power:GND")
+		(at 186.69 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
+		(in_bom no)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e0daddef-a30e-483f-8563-777dee36f2fa")
-		(property "Reference" "R608"
-			(at 119.07 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 119.07 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 119.57 60.77 0)
+		(uuid "d58805db-60f6-4756-a2bd-e57f517fe21b")
+		(property "Reference" "#PWR0500"
+			(at 186.69 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10031,11 +7603,20 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 119.57 63.31 0)
+		(property "Value" "GND"
+			(at 186.69 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 186.69 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10043,11 +7624,21 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "Description" ""
-			(at 115.57 59.69 0)
+			(at 186.69 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10055,89 +7646,14 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 119.57 65.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC1206FR-07100KL"
-			(at 119.57 68.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey" "311-100KFRCT-ND"
-			(at 119.57 70.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-07100KL/731439"
-			(at 119.57 73.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 119.57 76.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Assembly" "On PCB"
-			(at 119.57 78.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2"
-			(uuid "98f11b28-843e-4bae-9b9a-41c2dae38b02")
 		)
 		(pin "1"
-			(uuid "7f762573-6658-40a4-b75a-1f7969c5005b")
+			(uuid "5cdca55e-879a-45f0-a2f4-b9fd34c36a02")
 		)
 		(instances
 			(project "IEEEArcade"
 				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "R608")
+					(reference "#PWR0500")
 					(unit 1)
 				)
 			)
@@ -10145,161 +7661,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 105.41 59.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e769691e-2652-48dc-b5e7-846b089e142f")
-		(property "Reference" "R607"
-			(at 108.91 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 108.91 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 109.41 60.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 109.41 63.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 109.41 65.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC1206FR-07100KL"
-			(at 109.41 68.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey" "311-100KFRCT-ND"
-			(at 109.41 70.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-07100KL/731439"
-			(at 109.41 73.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 109.41 76.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Assembly" "On PCB"
-			(at 109.41 78.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2"
-			(uuid "2695eff7-ee35-4c89-bd12-1b8aa19e732f")
-		)
-		(pin "1"
-			(uuid "9b2f272e-edd2-4b36-b101-757a47414adc")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "R607")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 130.81 93.98 90)
+		(at 73.66 88.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10309,7 +7671,7 @@
 		(dnp no)
 		(uuid "e8cd6576-6829-4d6e-89d4-8d1bebfdd058")
 		(property "Reference" "R509"
-			(at 130.81 92.38 90)
+			(at 73.66 87.3 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10319,7 +7681,7 @@
 			)
 		)
 		(property "Value" "33"
-			(at 130.81 97.48 90)
+			(at 73.66 92.4 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10330,7 +7692,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 134.81 95.06 90)
+			(at 77.66 89.98 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10342,7 +7704,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 134.81 97.6 90)
+			(at 77.66 92.52 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10354,7 +7716,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 130.81 93.98 0)
+			(at 73.66 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10364,7 +7726,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 134.81 100.14 90)
+			(at 77.66 95.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10376,7 +7738,7 @@
 			)
 		)
 		(property "MPN" "RC1206FR-0733RL"
-			(at 134.81 102.68 90)
+			(at 77.66 97.6 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10388,7 +7750,7 @@
 			)
 		)
 		(property "DigiKey" "311-33.0FRCT-ND"
-			(at 134.81 105.22 90)
+			(at 77.66 100.14 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10400,7 +7762,7 @@
 			)
 		)
 		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-0733RL/728818"
-			(at 134.81 107.76 90)
+			(at 77.66 102.68 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10412,7 +7774,7 @@
 			)
 		)
 		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 134.81 110.3 90)
+			(at 77.66 105.22 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10424,7 +7786,7 @@
 			)
 		)
 		(property "Assembly" "On PCB"
-			(at 134.81 112.84 90)
+			(at 77.66 107.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10451,86 +7813,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 40.64 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "edf05a48-784d-43a3-9884-bb67a1967955")
-		(property "Reference" "#PWR0072"
-			(at 40.64 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 40.64 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 44.64 120.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 44.64 123 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 40.64 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4822e0cf-ec56-424c-820d-a67081b29a3a")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "#PWR0072")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
-		(at 172.72 35.56 90)
+		(at 74.93 30.48 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10540,7 +7824,7 @@
 		(dnp no)
 		(uuid "f262ca5c-3823-49cb-8e2e-7e13224bc045")
 		(property "Reference" "R501"
-			(at 172.72 33.96 90)
+			(at 74.93 28.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10550,7 +7834,7 @@
 			)
 		)
 		(property "Value" "33"
-			(at 172.72 39.06 90)
+			(at 74.93 33.98 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10561,7 +7845,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 176.72 36.64 90)
+			(at 78.93 31.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10573,7 +7857,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 176.72 39.18 90)
+			(at 78.93 34.1 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10585,7 +7869,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 172.72 35.56 0)
+			(at 74.93 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10595,7 +7879,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 176.72 41.72 90)
+			(at 78.93 36.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10607,7 +7891,7 @@
 			)
 		)
 		(property "MPN" "RC1206FR-0733RL"
-			(at 176.72 44.26 90)
+			(at 78.93 39.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10619,7 +7903,7 @@
 			)
 		)
 		(property "DigiKey" "311-33.0FRCT-ND"
-			(at 176.72 46.8 90)
+			(at 78.93 41.72 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10631,7 +7915,7 @@
 			)
 		)
 		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-0733RL/728818"
-			(at 176.72 49.34 90)
+			(at 78.93 44.26 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10643,7 +7927,7 @@
 			)
 		)
 		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 176.72 51.88 90)
+			(at 78.93 46.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10655,7 +7939,7 @@
 			)
 		)
 		(property "Assembly" "On PCB"
-			(at 176.72 54.42 90)
+			(at 78.93 49.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10683,7 +7967,7 @@
 	)
 	(symbol
 		(lib_id "Arcade:SN74AHCT245")
-		(at 110.49 106.68 0)
+		(at 53.34 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10693,7 +7977,7 @@
 		(dnp no)
 		(uuid "f2b8490e-40e7-40f0-9f68-44e156cdeb91")
 		(property "Reference" "U8"
-			(at 102.87 90.17 0)
+			(at 45.72 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10703,7 +7987,7 @@
 			)
 		)
 		(property "Value" "SN74AHCT245N"
-			(at 113.284 124.968 0)
+			(at 56.134 119.888 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10714,7 +7998,7 @@
 			)
 		)
 		(property "Footprint" "Package_DIP:DIP-20_W7.62mm"
-			(at 114.49 107.76 0)
+			(at 57.34 102.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10726,7 +8010,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct245.pdf"
-			(at 114.49 110.3 0)
+			(at 57.34 105.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10738,7 +8022,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 110.49 106.68 0)
+			(at 53.34 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10748,7 +8032,7 @@
 			)
 		)
 		(property "Manufacturer" "Texas Instruments"
-			(at 114.49 112.84 0)
+			(at 57.34 107.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10760,7 +8044,7 @@
 			)
 		)
 		(property "MPN" "SN74AHCT245N"
-			(at 114.49 115.38 0)
+			(at 57.34 110.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10772,7 +8056,7 @@
 			)
 		)
 		(property "DigiKey" "296-1476-5-ND"
-			(at 114.49 117.92 0)
+			(at 57.34 112.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10784,7 +8068,7 @@
 			)
 		)
 		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/texas-instruments/SN74AHCT245N/277122"
-			(at 114.49 120.46 0)
+			(at 57.34 115.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10796,7 +8080,7 @@
 			)
 		)
 		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 114.49 123 0)
+			(at 57.34 117.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10808,7 +8092,7 @@
 			)
 		)
 		(property "Assembly" "On PCB"
-			(at 114.49 125.54 0)
+			(at 57.34 120.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10890,7 +8174,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 140.97 101.6 90)
+		(at 83.82 96.52 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10900,7 +8184,7 @@
 		(dnp no)
 		(uuid "f8f17924-5a54-49cf-88f5-3ccd7ff35f9a")
 		(property "Reference" "R512"
-			(at 140.97 100 90)
+			(at 83.82 94.92 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10910,7 +8194,7 @@
 			)
 		)
 		(property "Value" "33"
-			(at 140.97 105.1 90)
+			(at 83.82 100.02 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10921,7 +8205,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 144.97 102.68 90)
+			(at 87.82 97.6 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10933,7 +8217,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 144.97 105.22 90)
+			(at 87.82 100.14 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10945,7 +8229,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 140.97 101.6 0)
+			(at 83.82 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10955,7 +8239,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 144.97 107.76 90)
+			(at 87.82 102.68 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10967,7 +8251,7 @@
 			)
 		)
 		(property "MPN" "RC1206FR-0733RL"
-			(at 144.97 110.3 90)
+			(at 87.82 105.22 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10979,7 +8263,7 @@
 			)
 		)
 		(property "DigiKey" "311-33.0FRCT-ND"
-			(at 144.97 112.84 90)
+			(at 87.82 107.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10991,7 +8275,7 @@
 			)
 		)
 		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-0733RL/728818"
-			(at 144.97 115.38 90)
+			(at 87.82 110.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11003,7 +8287,7 @@
 			)
 		)
 		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 144.97 117.92 90)
+			(at 87.82 112.84 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11015,7 +8299,7 @@
 			)
 		)
 		(property "Assembly" "On PCB"
-			(at 144.97 120.46 90)
+			(at 87.82 115.38 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11042,162 +8326,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 40.64 113.03 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fc774331-aaeb-4ed5-b8eb-e1e072831501")
-		(property "Reference" "R609"
-			(at 44.14 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 44.14 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 44.64 114.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 44.64 116.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 40.64 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 44.64 119.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC1206FR-07100KL"
-			(at 44.64 121.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey" "311-100KFRCT-ND"
-			(at 44.64 124.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/yageo/RC1206FR-07100KL/731439"
-			(at 44.64 126.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 44.64 129.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Assembly" "On PCB"
-			(at 44.64 131.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2"
-			(uuid "fd124124-800d-4005-b945-40f8fc085430")
-		)
-		(pin "1"
-			(uuid "011522a7-0678-4765-a30b-18a2c485a7a2")
-		)
-		(instances
-			(project "IEEEArcade"
-				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1/7043c964-e891-4ef9-88d7-10d78cd85a24"
-					(reference "R609")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
-		(at 119.38 83.82 90)
+		(at 62.23 78.74 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11207,7 +8337,7 @@
 		(dnp no)
 		(uuid "ff009183-177d-4875-be84-8586e6d9df05")
 		(property "Reference" "C31"
-			(at 117.475 77.47 90)
+			(at 60.325 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11218,7 +8348,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 117.475 80.01 90)
+			(at 60.325 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11229,7 +8359,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 120.46 79.82 0)
+			(at 63.31 74.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11241,7 +8371,7 @@
 			)
 		)
 		(property "Datasheet" "https://search.kemet.com/component-documentation/download/specsheet/C1206C104K5RACTU"
-			(at 123 79.82 0)
+			(at 65.85 74.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11253,7 +8383,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 119.38 83.82 0)
+			(at 62.23 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11263,7 +8393,7 @@
 			)
 		)
 		(property "Manufacturer" "KEMET"
-			(at 125.54 79.82 0)
+			(at 68.39 74.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11275,7 +8405,7 @@
 			)
 		)
 		(property "MPN" "C1206C104K5RACTU"
-			(at 128.08 79.82 0)
+			(at 70.93 74.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11287,7 +8417,7 @@
 			)
 		)
 		(property "DigiKey" "399-C1206C104K5RACTUCT-ND"
-			(at 130.62 79.82 0)
+			(at 73.47 74.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11299,7 +8429,7 @@
 			)
 		)
 		(property "DigiKey URL" "https://www.digikey.com/en/products/detail/kemet/C1206C104K5RACTU/411524"
-			(at 133.16 79.82 0)
+			(at 76.01 74.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11311,7 +8441,7 @@
 			)
 		)
 		(property "Verification" "Datasheet pinout/package checked; DigiKey stock seen 2026-11-04"
-			(at 135.7 79.82 0)
+			(at 78.55 74.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11323,7 +8453,7 @@
 			)
 		)
 		(property "Assembly" "On PCB"
-			(at 138.24 79.82 0)
+			(at 81.09 74.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
