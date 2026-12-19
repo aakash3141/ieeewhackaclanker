@@ -2387,16 +2387,6 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 50.8) (xy 40.64 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09c2a7f2-86b5-40ac-8f41-7504d6d02e83")
-	)
-	(wire
-		(pts
 			(xy 147.32 45.72) (xy 152.4 45.72)
 		)
 		(stroke
@@ -2537,7 +2527,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 48.26) (xy 41.91 48.26)
+			(xy 39.37 48.26) (xy 41.91 48.26)
 		)
 		(stroke
 			(width 0)
@@ -4125,7 +4115,7 @@
 	)
 	(global_label "DISP_B"
 		(shape bidirectional)
-		(at 40.64 50.8 180)
+		(at 39.37 48.26 180)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -4134,7 +4124,7 @@
 		)
 		(uuid "d8e1252b-9187-4adb-8d84-5e3fef63c158")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.64 50.8 0)
+			(at 39.37 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

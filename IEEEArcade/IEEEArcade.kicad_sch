@@ -10,121 +10,6 @@
 		(company "UW-Madison IEEE")
 	)
 	(lib_symbols
-	(symbol "power:PWR_FLAG"
-		(power global)
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 0)
-			(hide yes)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "#FLG"
-			(at 0 1.905 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 0 3.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "flag power"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "PWR_FLAG_0_0"
-			(pin power_out line
-				(at 0 0 90)
-				(length 0)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(symbol "PWR_FLAG_0_1"
-			(polyline
-				(pts
-					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
 		(symbol "Arcade:TPS54202H"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3911,6 +3796,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "EEPROM"
 		(exclude_from_sim no)
@@ -3984,10 +3984,22 @@
 		(uuid "3e0dfba1-195d-4db8-9fdb-d855bb3d9e8f")
 	)
 	(junction
+		(at 97.79 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4516f837-1176-4836-bec4-25ebddfc214e")
+	)
+	(junction
 		(at 119.38 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4cc7f4fd-3046-4080-acb9-1ce5c7b0884a")
+	)
+	(junction
+		(at 204.47 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4e07b31f-d0ff-44af-97ef-d50c62219708")
 	)
 	(junction
 		(at 226.06 41.91)
@@ -4673,6 +4685,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 41.91) (xy 196.85 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ce61bd0-a688-4e4c-83b4-5f4e7a9fd17e")
+	)
+	(wire
+		(pts
 			(xy 185.42 232.41) (xy 185.42 237.49)
 		)
 		(stroke
@@ -4760,6 +4782,16 @@
 			(type default)
 		)
 		(uuid "34cedb00-85a5-4b3e-9dab-5a4e7bb4e7e3")
+	)
+	(wire
+		(pts
+			(xy 97.79 39.37) (xy 81.28 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34ef5ecd-0798-4f23-9077-69036ddcd963")
 	)
 	(wire
 		(pts
@@ -5143,7 +5175,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 41.91) (xy 196.85 41.91)
+			(xy 264.16 41.91) (xy 204.47 41.91)
 		)
 		(stroke
 			(width 0)
@@ -5470,6 +5502,16 @@
 			(type default)
 		)
 		(uuid "7a700679-f424-415e-a908-8d5f4292e310")
+	)
+	(wire
+		(pts
+			(xy 204.47 41.91) (xy 200.66 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a7900ba-9cad-4b6f-8972-c13691b2dd34")
 	)
 	(wire
 		(pts
@@ -5913,7 +5955,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 39.37) (xy 106.68 39.37)
+			(xy 97.79 39.37) (xy 106.68 39.37)
 		)
 		(stroke
 			(width 0)
@@ -8760,6 +8802,80 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 278.13 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0dea683c-b393-4afd-ab5c-f34183d1b857")
+		(property "Reference" "#FLG0003"
+			(at 278.13 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 278.13 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 278.13 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 278.13 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 278.13 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ada1e92a-1979-4ceb-87c5-733eab76dba0")
+		)
+		(instances
+			(project "IEEEArcade"
+				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1"
+					(reference "#FLG0003")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 281.94 81.28 90)
 		(unit 1)
@@ -11219,6 +11335,154 @@
 			(project "IEEEArcade"
 				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1"
 					(reference "#PWR0034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 204.47 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "670495ff-62d0-4590-b93e-f06f9c58d871")
+		(property "Reference" "#FLG0002"
+			(at 204.47 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 204.47 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 204.47 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 204.47 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aff8aa56-abf0-498c-b8e4-2a9b49425b34")
+		)
+		(instances
+			(project "IEEEArcade"
+				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1"
+					(reference "#FLG0002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 97.79 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "681a10d5-7cee-4ab2-8abf-bccf41f00c6a")
+		(property "Reference" "#FLG0001"
+			(at 97.79 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 97.79 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 97.79 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0e113659-b0b7-4fbd-b0fc-ce9684dcf747")
+		)
+		(instances
+			(project "IEEEArcade"
+				(path "/033e3a4b-8178-40cd-b469-d1162cf80eb1"
+					(reference "#FLG0001")
 					(unit 1)
 				)
 			)
@@ -17866,16 +18130,4 @@
 		)
 	)
 	(embedded_fonts no)
-	(symbol (lib_id "power:PWR_FLAG") (at 81.28 39.37 0) (unit 1) (in_bom no) (on_board no) (uuid "681a10d5-7cee-4ab2-8abf-bccf41f00c6a")
- (property "Reference" "#FLG0001" (at 81.28 39.37 0) (effects (font (size 1 1)) (hide yes)))
- (property "Value" "PWR_FLAG" (at 81.28 35.56 0) (effects (font (size 1 1))))
- (pin "1" (uuid "0e113659-b0b7-4fbd-b0fc-ce9684dcf747")) (instances (project "IEEEArcade" (path "/caebd39c-3961-4ff0-8468-618c1200624c" (reference "#FLG0001") (unit 1)))))
-	(symbol (lib_id "power:PWR_FLAG") (at 196.85 41.91 0) (unit 1) (in_bom no) (on_board no) (uuid "670495ff-62d0-4590-b93e-f06f9c58d871")
- (property "Reference" "#FLG0002" (at 196.85 41.91 0) (effects (font (size 1 1)) (hide yes)))
- (property "Value" "PWR_FLAG" (at 196.85 38.10 0) (effects (font (size 1 1))))
- (pin "1" (uuid "aff8aa56-abf0-498c-b8e4-2a9b49425b34")) (instances (project "IEEEArcade" (path "/caebd39c-3961-4ff0-8468-618c1200624c" (reference "#FLG0002") (unit 1)))))
-	(symbol (lib_id "power:PWR_FLAG") (at 278.13 41.91 0) (unit 1) (in_bom no) (on_board no) (uuid "0dea683c-b393-4afd-ab5c-f34183d1b857")
- (property "Reference" "#FLG0003" (at 278.13 41.91 0) (effects (font (size 1 1)) (hide yes)))
- (property "Value" "PWR_FLAG" (at 278.13 38.10 0) (effects (font (size 1 1))))
- (pin "1" (uuid "ada1e92a-1979-4ceb-87c5-733eab76dba0")) (instances (project "IEEEArcade" (path "/caebd39c-3961-4ff0-8468-618c1200624c" (reference "#FLG0003") (unit 1)))))
 )
